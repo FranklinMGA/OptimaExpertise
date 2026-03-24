@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nos Services - Optima Trade</title>
+    <link rel="stylesheet" href="css/styles-updated.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+     <style>
+        /* Watermark background */
+        body {
+            position: relative;
+            background: linear-gradient(to bottom, #F8FCFF 0%, #EFF6FB 100%);
+        }
+        
+        body::before {
+            content: '';
+            position: fixed;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            width: 60%;
+            height: 60%;
+            background-image: url('data:image/webp;base64,UklGRsgFAABXRUJQVlA4WAoAAAAgAAAAYwEAswEASUNDUMgBAAAAAAHIAAAAAAQwAABtbnRyUkdCIFhZWiAH4AABAAEAAAAAAABhY3NwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQAA9tYAAQAAAADTLQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAlkZXNjAAAA8AAAACRyWFlaAAABFAAAABRnWFlaAAABKAAAABRiWFlaAAABPAAAABR3dHB0AAABUAAAABRyVFJDAAABZAAAAChnVFJDAAABZAAAAChiVFJDAAABZAAAAChjcHJ0AAABjAAAADxtbHVjAAAAAAAAAAEAAAAMZW5VUwAAAAgAAAAcAHMAUgBHAEJYWVogAAAAAAAAb6IAADj1AAADkFhZWiAAAAAAAABimQAAt4UAABjaWFlaIAAAAAAAACSgAAAPhAAAts9YWVogAAAAAAAA9tYAAQAAAADTLXBhcmEAAAAAAAQAAAACZmYAAPKnAAANWQAAE9AAAApbAAAAAAAAAABtbHVjAAAAAAAAAAEAAAAMZW5VUwAAACAAAAAcAEcAbwBvAGcAbABlACAASQBuAGMALgAgADIAMAAxADZWUDgg2gMAABBQAJ0BKmQBtAE+USSPRqOmIaEgkcnowAoJaW78Idj6yT5JuAdGSlVSntnjE7+3T4AGpcKTOi/REXCkzov0RFwpM6L9ERcKTOi/REXCkzov0RFwpM6L9ERcKTJGqQcZ7UHIWp0Y/ZxUHVr5e0NJ/1H0M/NlD/Xy/s4qDq18nRlEAbGfVQd9KDq18v7OIFWfL8GIfQ6tfL+zioOrWK870wQ4C36IM6L9ERcKTOhapWJ3rBOrskYccBFETIDabPyDl8v7OKWPRaGL4bsJdpZQoCmNk3mgRE8KR6FaQVJ30u81e+Z0lEtE6zBcftco0gbveNNe+FKDqvsmpkRW52wTfkTPIFT8RxvEzH5OalQLfnovrbjGT/3P5StpSPsUpiAQEfAX6H0+Ym+MdbDElTDW0LNYDn6UHTymisBSWuhY+sev5fVAdF8YhBCxRkEyynxj9iDxuLmGP1no3wkEafzFLoaNN0B4lERalUmOrXy/jPXvMqgmWOUwyU99KURS7/zvgfuTVbvKS181VnFQa9ARuG5PJkWEXBs3bA+PZUbBNVoy3dwia+X8nlVPEWiF5BmC0EFJG/Vsv3SR+hIieDlriXPyDq1lUtXo5RVlaaQ3QtlVniIuDD6pwWlO7IFUKSWRIoSg4emkkCeKTOi+xH1P9dZjueX9mtSwmLRR+P4x+zWKx8xnMlBtqZfSf2mQvb3oGNGPMX4x+zWxmCMPyBDhH2k0uqmf5ksGrJ6X0/8k9GP2cVBtFvXoMIuLI7ISDK9aUwzPgrimg35eMKipOuIvxj9nFIiM9gyIR7h20nQWNy+LMqEiLhSZ0X6Ikc7V/6UHVr5f2cVB1a+X9nFQdWvl/ZxUHVr5f2cU/gAA/vowAAAK1szihWes9mpExwehWxDjni4hzBtBeNdTMb/NVHsPP4a/gZzd65IehdsTGaL5BfKM8lT7/NnKbqmVo3I/yU17beotFhya/aBq+ARGkjCggdVD83VxyJEYOXs1o4i0I8fHgiu4IQnRazH2Ur97EchxsaPjNMsLkLI7kKBjH4nI9qlGB/C+mxwEKeoehg5P4ImbbLUS8r4MYyxwGVU0UNgE7Z7b5UNPE2ONAlnmUqSdGdoMeo9okbfs8n3MpQ3/8MV5qeeQVA/ZeX0TCLb2mJEYTZpS407mF0NXesKDM5+IT9GEtahZOCSFN11g+0/K1mm9BeLViHYwnYoNhS1pIT0DtSU7kQCfk3TX0bHcXCNoFc4ZQNCEONGXY+3Usr+UjD0BOeappl3AkD833HLsoClaCUfmxvGbCbdbdFgJK4kJbOgxmii5OAAAAAAA');
+            background-repeat: no-repeat;
+            background-position: center;
+            background-size: contain;
+            opacity: 0.03;
+            z-index: 0;
+            pointer-events: none;
+        }
+        
+        nav, section, footer {
+            position: relative;
+            z-index: 1;
+        }
+
+        /* HERO SECTION - Style identique à products.html */
+        .page-hero {
+            position: relative;
+            min-height: 60vh;
+            display: flex;
+            align-items: center;
+            padding-top: 100px;
+            overflow: hidden;
+        }
+
+        .page-hero .hero-background::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: url('images/logo.jpeg') center center / cover no-repeat;
+            filter: brightness(0.4);
+        }
+
+        .page-hero .hero-overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: 
+                linear-gradient(135deg, 
+                    rgba(100, 194, 194, 0.85) 0%,
+                    rgba(46, 125, 125, 0.8) 30%,
+                    rgba(26, 77, 77, 0.85) 70%,
+                    rgba(10, 46, 61, 0.9) 100%);
+        }
+
+        .page-hero .container {
+            position: relative;
+            z-index: 1;
+            text-align: center;
+        }
+
+        .page-hero .hero-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            background: rgba(255, 140, 0, 0.2);
+            border: 1px solid rgba(255, 140, 0, 0.5);
+            padding: 0.5rem 1.2rem;
+            border-radius: 50px;
+            margin-bottom: 1.5rem;
+            backdrop-filter: blur(10px);
+        }
+
+        .page-hero .hero-badge i {
+            color: #FF8C00;
+            font-size: 0.9rem;
+        }
+
+        .page-hero .hero-badge span {
+            color: white;
+            font-size: 0.85rem;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .page-hero .page-title {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .page-hero .title-main {
+            font-size: 2.2rem;
+            font-weight: 300;
+            color: white;
+            letter-spacing: -1px;
+            line-height: 1.2;
+        }
+
+        .page-hero .title-highlight {
+            font-size: 3.2rem;
+            font-weight: 800;
+            background: linear-gradient(135deg, #FF8C00 0%, #FFB347 50%, #64C2C2 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            letter-spacing: -2px;
+            line-height: 1.1;
+        }
+
+        .page-hero .page-subtitle {
+            font-size: 1.15rem;
+            color: rgba(255, 255, 255, 0.9);
+            margin-top: 1.5rem;
+            line-height: 1.9;
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        @media (max-width: 768px) {
+            .page-hero .title-main {
+                font-size: 1.6rem;
+            }
+            
+            .page-hero .title-highlight {
+                font-size: 2.2rem;
+            }
+        }
+    </style>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- NAVIGATION -->
+    <nav class="navbar" id="navbar">
+        <div class="container nav-container">
+            <div class="nav-logo">
+                <a href="index.html">
+                     <img src="images/Logo2.jpg" alt="Optima Trade" class="logo-img">
+                </a>
+            </div>
+            <div class="nav-right">
+                <div class="language-selector">
+                    <button class="lang-btn active" onclick="changeLanguage('fr')" data-lang="fr">FR</button>
+                    <button class="lang-btn" onclick="changeLanguage('en')" data-lang="en">EN</button>
+                    <button class="lang-btn" onclick="changeLanguage('es')" data-lang="es">ES</button>
+                </div>
+                <button class="nav-toggle" id="navToggle">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html" class="nav-link" data-translate="nav-home">Accueil</a></li>
+                <li><a href="about.html" class="nav-link" data-translate="nav-about">À Propos</a></li>
+                <li><a href="products.html" class="nav-link" data-translate="nav-products">Produits</a></li>
+                <li><a href="services.html" class="nav-link active" data-translate="nav-services">Services</a></li>
+                <li><a href="certifications.html" class="nav-link" data-translate="nav-certifications">Certifications</a></li>
+                <li><a href="contact.html" class="nav-link" data-translate="nav-contact">Contact</a></li>
+                <li><a href="contact.html" class="btn-nav" data-translate="btn-quote">Demander un Devis</a></li>
+            </ul>
+        </div>
+    </nav>
+
+
+    <section class="page-hero">
+        <div class="hero-background"><div class="hero-overlay"></div></div>
+        <div class="container">
+            <div class="hero-badge">
+                <i class="fas fa-cogs"></i>
+                <span>Nos Solutions</span>
+            </div>
+            <h1 class="page-title">
+                <span class="title-highlight" data-translate="services-page-title">Découvrez Nos</span>
+                <span class="title-highlight" data-translate="services-page-title2">Services Experts</span>
+            </h1>
+            <p class="page-subtitle" data-translate="services-page-subtitle">Solutions complètes pour votre approvisionnement</p>
+        </div>
+    </section>
+
+    <section class="services-detail">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle" data-translate="services-detail-subtitle">Ce Que Nous Faisons</span>
+                <h2 class="section-title" data-translate="services-detail-title">Bien Plus Qu'une Simple Mise en Relation</h2>
+                <p class="section-description" data-translate="services-detail-description">Notre rôle est d'optimiser vos achats et de garantir la continuité de votre production.</p>
+            </div>
+
+            <div class="service-full">
+                <div class="service-content">
+                    <div class="service-number">01 <i class="fas fa-search"></i></div>
+
+                    <div class="service-text">
+                        <h3 data-translate="service1-title"> Sourcing et Intermédiation</h3>
+                        <p data-translate="service1-description">Identification et sélection des meilleurs fournisseurs à travers nos centrales d'achat partenaires.</p>
+                        <ul>
+                            <li data-translate="service1-item1">✓ Réseau étendu de fournisseurs certifiés internationaux</li>
+                            <li data-translate="service1-item2">✓ Vérification rigoureuse de la qualité et conformité</li>
+                            <li data-translate="service1-item3">✓ Comparaison détaillée des offres pour optimiser vos coûts</li>
+                            <li data-translate="service1-item4">✓ Négociation experte en votre nom</li>
+                        </ul>
+                    </div>
+
+                    <!-- 🖼️ Image à droite -->
+                    <div class="service-image">
+                        <img src="images/Capture5.JPG" alt="Sourcing et intermédiaire">
+                    </div>
+                </div>
+            </div>
+
+
+            <div class="service-full">
+                <div class="service-content">
+                    <div class="service-number">02 <i class="fas fa-handshake"></i></div> 
+                    <div class="service-text">
+                        <h3 data-translate="service2-title"> Négociation Groupée</h3>
+                        <p  data-translate="service2-description">Mutualisation des volumes pour obtenir des prix plus compétitifs et des conditions plus stables.</p>
+                        <ul>
+                            <li data-translate="service2-item1">✓ Pouvoir d'achat optimisé grâce aux volumes groupés</li>
+                            <li data-translate="service2-item2">✓ Tarifs préférentiels négociés avec nos partenaires</li>
+                            <li data-translate="service2-item3">✓ Conditions de paiement flexibles adaptées à vos besoins</li>
+                            <li data-translate="service2-item4">✓ Stabilité des prix garantie sur le long terme</li>
+                        </ul>
+                    </div>
+                    <div class="service-image">
+                        <img src="images/Capture6.JPG" alt="Négociation groupée">
+                    </div>
+
+                </div>
+            </div>
+
+            <div class="service-full">
+                <div class="service-content">
+                    <div class="service-number">03 <i class="fas fa-truck"></i></div>
+                    <div class="service-text">
+                        <h3 data-translate="service3-title"> Suivi Logistique et Qualité</h3>
+                        <p  data-translate="service3-description">Assistance complète sur les délais, le transport, les documents de conformité et le contrôle qualité.</p>
+                        <ul>
+                            <li data-translate="service3-item1">✓ Gestion proactive des délais de livraison</li>
+                            <li data-translate="service3-item2">✓ Organisation du transport international et local</li>
+                            <li data-translate="service3-item3">✓ Préparation documents douaniers et certificats requis</li>
+                            <li data-translate="service3-item4">✓ Contrôle qualité rigoureux à réception</li>
+                        </ul>
+                    </div>
+                    <div class="service-image">
+                        <img src="images/Capture7.JPG" alt="Négociation groupée">
+                    </div>
+
+                </div>
+            </div>
+
+            <div class="service-full">
+                <div class="service-content">
+                    <div class="service-number">04 <i class="fas fa-chart-line"></i></div>
+                    <div class="service-text">
+                        <h3 data-translate="service4-title"> Conseil en Approvisionnement </h3>
+                        <p data-translate="service4-description">Analyse de vos besoins, planification des achats et accompagnement pour éviter les ruptures de stock.</p>
+                        <ul>
+                            <li data-translate="service4-item1">✓ Analyse approfondie de vos besoins spécifiques</li>
+                            <li data-translate="service4-item2">✓ Planification stratégique des achats optimisée</li>
+                            <li data-translate="service4-item3">✓ Optimisation de vos niveaux de stocks</li>
+                            <li data-translate="service4-item4">✓ Veille marché et suivi des tendances prix</li>
+                        </ul>
+                    </div>
+                    <div class="service-image">
+                        <img src="images/Capture8.JPG" alt="Négociation groupée">
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="why-work-with-us">
+        <div class="container">
+            <h2 data-translate="why-work-title">Pourquoi Travailler avec OPTIMA TRADE ?</h2>
+            <div class="values-grid">
+                <div class="value-card">
+                    <i class="fas fa-bolt"></i>
+                    <h3 data-translate="why-work-value1-title">Efficacité</h3>
+                    <p data-translate="why-work-value1-text">Processus optimisés pour un approvisionnement rapide et sans accroc. Notre expertise garantit des délais respectés.</p>
+                </div>
+                <div class="value-card">
+                    <i class="fas fa-eye"></i>
+                    <h3 data-translate="why-work-value2-title">Transparence</h3>
+                    <p data-translate="why-work-value2-text">Communication claire sur les prix, délais et conditions. Pas de surprises, que de la confiance.</p>
+                </div>
+                <div class="value-card">
+                    <i class="fas fa-handshake"></i>
+                    <h3 data-translate="why-work-value3-title">Fiabilité</h3>
+                    <p data-translate="why-work-value3-text">Engagement tenu et partenariat sur le long terme. Nous sommes là pour votre réussite durable.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="cta-section">
+        <div class="container">
+            <div class="cta-content">
+                <h2 data-translate="cta-title">Besoin d'un Partenaire Fiable ?</h2>
+                <p data-translate="cta-text">Discutons de vos besoins en approvisionnement et trouvons ensemble les meilleures solutions</p>
+                <a href="contact.html" class="btn btn-primary" Data-translate="cta-btn">Nous Contacter Maintenant</a>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-col">
+                    <img src="images/Logo2.jpg" alt="Optima Trade" class="footer-logo">
+                    <p class="footer-description" data-translate="footer-description">Votre partenaire de confiance en approvisionnement industriel. Improve your business with Optima Trade.</p>
+                    <div class="social-links">
+                        <a href="#" class="social-link" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                        <a href="#" class="social-link" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="social-link" aria-label="Facebook"><i class="fab fa-facebook"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4 class="footer-title" data-translate="footer-nav-title">Navigation</h4>
+                    <ul class="footer-links">
+                        <li><a href="index.html" data-translate="nav-home">Accueil</a></li>
+                        <li><a href="about.html" data-translate="nav-about">À Propos</a></li>
+                        <li><a href="products.html" data-translate="nav-products">Produits</a></li>
+                        <li><a href="services.html" data-translate="nav-services">Services</a></li>
+                        <li><a href="certifications.html" data-translate="nav-certifications">Certifications</a></li>
+                        <li><a href="contact.html" data-translate="nav-contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4 class="footer-title" data-translate="footer-presence-title">Notre Présence</h4>
+                    <ul class="footer-links">
+                        <li>🇨🇲 <span data-translate="country-cameroon">Cameroun</span></li>
+                        <li>🇨🇮 <span data-translate="country-ivory">Côte d'Ivoire</span></li>
+                        <li>🇲🇱 <span data-translate="country-mali">Mali</span></li>
+                        <li>🇸🇳 <span data-translate="country-senegal">Sénégal</span></li>
+                        <li>🇨🇬 <span data-translate="country-congo">Congo</span></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4 class="footer-title" data-translate="footer-contact-title">Contact</h4>
+                    <ul class="footer-contact">
+                        <li><i class="fas fa-map-marker-alt"></i> Douala, Deido Grand Moulin face Quifeurou</li>
+                        <li><i class="fas fa-phone"></i> +237 656 353 555</li>
+                        <li><i class="fas fa-envelope"></i> contact@optimaexpertise.com</li>
+                        <li><i class="fas fa-clock"></i> <span data-translate="footer-hours">Lun-Ven: 8h00-17h00</span></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; <span id="currentYear">2025</span> Optima Trade. <span data-translate="footer-rights">Tous droits réservés</span>.</p>
+            </div>
+        </div>
+    </footer>
+    <script src="JS/script3.js"></script>
+</body>
+</html>

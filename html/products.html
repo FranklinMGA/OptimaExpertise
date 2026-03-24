@@ -1,0 +1,965 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nos Produits - Optima Trade</title>
+    <link rel="stylesheet" href="css/styles-updated.css">
+    <style>
+        /* Watermark background */
+        body {
+            position: relative;
+        }
+        
+        body::before {
+            content: '';
+            position: fixed;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            width: 60%;
+            height: 60%;
+            background-image: url('data:image/webp;base64,UklGRsgFAABXRUJQVlA4WAoAAAAgAAAAYwEAswEASUNDUMgBAAAAAAHIAAAAAAQwAABtbnRyUkdCIFhZWiAH4AABAAEAAAAAAABhY3NwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQAA9tYAAQAAAADTLQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAlkZXNjAAAA8AAAACRyWFlaAAABFAAAABRnWFlaAAABKAAAABRiWFlaAAABPAAAABR3dHB0AAABUAAAABRyVFJDAAABZAAAAChnVFJDAAABZAAAAChiVFJDAAABZAAAAChjcHJ0AAABjAAAADxtbHVjAAAAAAAAAAEAAAAMZW5VUwAAAAgAAAAcAHMAUgBHAEJYWVogAAAAAAAAb6IAADj1AAADkFhZWiAAAAAAAABimQAAt4UAABjaWFlaIAAAAAAAACSgAAAPhAAAts9YWVogAAAAAAAA9tYAAQAAAADTLXBhcmEAAAAAAAQAAAACZmYAAPKnAAANWQAAE9AAAApbAAAAAAAAAABtbHVjAAAAAAAAAAEAAAAMZW5VUwAAACAAAAAcAEcAbwBvAGcAbABlACAASQBuAGMALgAgADIAMAAxADZWUDgg2gMAABBQAJ0BKmQBtAE+USSPRqOmIaEgkcnowAoJaW78Idj6yT5JuAdGSlVSntnjE7+3T4AGpcKTOi/REXCkzov0RFwpM6L9ERcKTOi/REXCkzov0RFwpM6L9ERcKTJGqQcZ7UHIWp0Y/ZxUHVr5e0NJ/1H0M/NlD/Xy/s4qDq18nRlEAbGfVQd9KDq18v7OIFWfL8GIfQ6tfL+zioOrWK870wQ4C36IM6L9ERcKTOhapWJ3rBOrskYccBFETIDabPyDl8v7OKWPRaGL4bsJdpZQoCmNk3mgRE8KR6FaQVJ30u81e+Z0lEtE6zBcftco0gbveNNe+FKDqvsmpkRW52wTfkTPIFT8RxvEzH5OalQLfnovrbjGT/3P5StpSPsUpiAQEfAX6H0+Ym+MdbDElTDW0LNYDn6UHTymisBSWuhY+sev5fVAdF8YhBCxRkEyynxj9iDxuLmGP1no3wkEafzFLoaNN0B4lERalUmOrXy/jPXvMqgmWOUwyU99KURS7/zvgfuTVbvKS181VnFQa9ARuG5PJkWEXBs3bA+PZUbBNVoy3dwia+X8nlVPEWiF5BmC0EFJG/Vsv3SR+hIieDlriXPyDq1lUtXo5RVlaaQ3QtlVniIuDD6pwWlO7IFUKSWRIoSg4emkkCeKTOi+xH1P9dZjueX9mtSwmLRR+P4x+zWKx8xnMlBtqZfSf2mQvb3oGNGPMX4x+zWxmCMPyBDhH2k0uqmf5ksGrJ6X0/8k9GP2cVBtFvXoMIuLI7ISDK9aUwzPgrimg35eMKipOuIvxj9nFIiM9gyIR7h20nQWNy+LMqEiLhSZ0X6Ikc7V/6UHVr5f2cVB1a+X9nFQdWvl/ZxUHVr5f2cU/gAA/vowAAAK1szihWes9mpExwehWxDjni4hzBtBeNdTMb/NVHsPP4a/gZzd65IehdsTGaL5BfKM8lT7/NnKbqmVo3I/yU17beotFhya/aBq+ARGkjCggdVD83VxyJEYOXs1o4i0I8fHgiu4IQnRazH2Ur97EchxsaPjNMsLkLI7kKBjH4nI9qlGB/C+mxwEKeoehg5P4ImbbLUS8r4MYyxwGVU0UNgE7Z7b5UNPE2ONAlnmUqSdGdoMeo9okbfs8n3MpQ3/8MV5qeeQVA/ZeX0TCLb2mJEYTZpS407mF0NXesKDM5+IT9GEtahZOCSFN11g+0/K1mm9BeLViHYwnYoNhS1pIT0DtSU7kQCfk3TX0bHcXCNoFc4ZQNCEONGXY+3Usr+UjD0BOeappl3AkD833HLsoClaCUfmxvGbCbdbdFgJK4kJbOgxmii5OAAAAAAA');
+            background-repeat: no-repeat;
+            background-position: center;
+            background-size: contain;
+            opacity: 0.03;
+            z-index: 0;
+            pointer-events: none;
+        }
+        
+        nav, section, footer {
+            position: relative;
+            z-index: 1;
+        }
+       .subcategory-image {
+    width: 100%;
+    height: 280px;
+    margin-top: 24px;
+    border-radius: 18px;
+    overflow: hidden;
+    box-shadow: 0 18px 36px rgba(0, 0, 0, 0.18);
+}
+
+.subcategory-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+/* HERO SECTION - Style identique à index.html */
+.page-hero {
+    position: relative;
+    min-height: 60vh;
+    display: flex;
+    align-items: center;
+    padding-top: 100px;
+    overflow: hidden;
+}
+
+.page-hero .hero-background::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: url('images/logo.jpeg') center center / cover no-repeat;
+    filter: brightness(0.4);
+}
+
+.page-hero .hero-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: 
+        linear-gradient(135deg, 
+            rgba(100, 194, 194, 0.85) 0%,
+            rgba(46, 125, 125, 0.8) 30%,
+            rgba(26, 77, 77, 0.85) 70%,
+            rgba(10, 46, 61, 0.9) 100%);
+}
+
+.page-hero .container {
+    position: relative;
+    z-index: 1;
+    text-align: center;
+}
+
+.page-hero .hero-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    background: rgba(255, 140, 0, 0.2);
+    border: 1px solid rgba(255, 140, 0, 0.5);
+    padding: 0.5rem 1.2rem;
+    border-radius: 50px;
+    margin-bottom: 1.5rem;
+    backdrop-filter: blur(10px);
+}
+
+.page-hero .hero-badge i {
+    color: #FF8C00;
+    font-size: 0.9rem;
+}
+
+.page-hero .hero-badge span {
+    color: white;
+    font-size: 0.85rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.page-hero .page-title {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.page-hero .title-main {
+    font-size: 2.2rem;
+    font-weight: 300;
+    color: white;
+    letter-spacing: -1px;
+    line-height: 1.2;
+}
+
+.page-hero .title-highlight {
+    font-size: 3.2rem;
+    font-weight: 800;
+    background: linear-gradient(135deg, #FF8C00 0%, #FFB347 50%, #64C2C2 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    letter-spacing: -2px;
+    line-height: 1.1;
+}
+
+.page-hero .page-subtitle {
+    font-size: 1.15rem;
+    color: rgba(255, 255, 255, 0.9);
+    margin-top: 1.5rem;
+    line-height: 1.9;
+    max-width: 600px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* CERTIFICATIONS SECTION - Style identique à CTA section de index.html */
+.certifications-info {
+    background: linear-gradient(135deg, #FF6B00 0%, #FF8C00 30%, #1A4D4D 100%);
+    padding: 5rem 0;
+    position: relative;
+    overflow: hidden;
+}
+
+.certifications-info::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: 
+        radial-gradient(circle at 20% 50%, rgba(255, 140, 0, 0.3) 0%, transparent 50%),
+        radial-gradient(circle at 80% 50%, rgba(100, 194, 194, 0.2) 0%, transparent 50%);
+}
+
+.certifications-info .container {
+    position: relative;
+    z-index: 1;
+}
+
+.certifications-info .cert-content {
+    text-align: center;
+    color: white;
+}
+
+.certifications-info h2 {
+    font-size: 2.5rem;
+    font-weight: 700;
+    margin-bottom: 1.5rem;
+    color: white;
+}
+
+.certifications-info h2 i {
+    color: #FFB347;
+    margin-right: 1rem;
+}
+
+.certifications-info p {
+    font-size: 1.2rem;
+    margin-bottom: 2.5rem;
+    color: rgba(255, 255, 255, 0.9);
+}
+
+.cert-badges {
+    display: flex;
+    gap: 1.5rem;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin-bottom: 3rem;
+}
+
+.cert-badge {
+    background: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(10px);
+    border: 2px solid rgba(255, 255, 255, 0.3);
+    padding: 1rem 2rem;
+    border-radius: 50px;
+    font-weight: 700;
+    font-size: 1.1rem;
+    color: white;
+    transition: all 0.3s ease;
+}
+
+.cert-badge:hover {
+    background: rgba(255, 255, 255, 0.25);
+    transform: translateY(-4px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+}
+
+.certifications-info .btn-primary {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.8rem;
+    background: white;
+    color: #FF6B00;
+    padding: 1.1rem 2.5rem;
+    border-radius: 50px;
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 1rem;
+    transition: all 0.3s ease;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+}
+
+.certifications-info .btn-primary:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.3);
+}
+
+@media (max-width: 768px) {
+    .page-hero .title-main {
+        font-size: 1.6rem;
+    }
+    
+    .page-hero .title-highlight {
+        font-size: 2.2rem;
+    }
+    
+    .certifications-info h2 {
+        font-size: 1.8rem;
+    }
+    
+    .cert-badges {
+        gap: 1rem;
+    }
+    
+    .cert-badge {
+        padding: 0.8rem 1.5rem;
+        font-size: 0.95rem;
+    }
+}
+
+/* Background color - identique à index */
+body {
+    background: linear-gradient(to bottom, #F8FCFF 0%, #EFF6FB 100%);
+}
+
+/* Product items - Design créatif et attractif */
+.product-item {
+    position: relative;
+    background: white;
+    border-radius: 20px;
+    padding: 2rem;
+    transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+    border: 2px solid transparent;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+.product-item::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 5px;
+    background: linear-gradient(90deg, #FF6B00, #FF8C00, #64C2C2);
+    transform: scaleX(0);
+    transform-origin: left;
+    transition: transform 0.4s ease;
+}
+
+.product-item:hover::before {
+    transform: scaleX(1);
+}
+
+.product-item:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 20px 40px rgba(255, 107, 0, 0.2);
+    border-color: rgba(255, 140, 0, 0.3);
+}
+
+.product-item-header {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    margin-bottom: 1.2rem;
+    padding-bottom: 1rem;
+    border-bottom: 2px solid #F0F0F0;
+}
+
+.product-item-header i {
+    width: 50px;
+    height: 50px;
+    background: linear-gradient(135deg, #FF6B00, #FF8C00);
+    color: white;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.3rem;
+    box-shadow: 0 6px 15px rgba(255, 107, 0, 0.3);
+    transition: all 0.3s ease;
+}
+
+.product-item:hover .product-item-header i {
+    transform: rotate(10deg) scale(1.1);
+    box-shadow: 0 8px 20px rgba(255, 107, 0, 0.4);
+}
+
+.product-item-header h4 {
+    font-size: 1.3rem;
+    font-weight: 700;
+    color: #1A4D4D;
+    margin: 0;
+}
+
+.product-item > p {
+    color: #555;
+    line-height: 1.7;
+    margin-bottom: 1.5rem;
+    font-size: 0.95rem;
+}
+
+.product-item ul {
+    list-style: none;
+    padding: 0;
+    margin: 0 0 1.5rem 0;
+}
+
+.product-item ul li {
+    padding: 0.6rem 0;
+    color: #666;
+    font-size: 0.9rem;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    transition: all 0.3s ease;
+}
+
+.product-item:hover ul li {
+    color: #333;
+    transform: translateX(5px);
+}
+
+.product-item ul li::before {
+    content: '✓';
+    color: #FF8C00;
+    font-weight: 700;
+    font-size: 1.1rem;
+}
+
+.product-tag {
+    display: inline-block;
+    background: linear-gradient(135deg, #FF6B00, #FF8C00);
+    color: white;
+    padding: 0.4rem 1rem;
+    border-radius: 20px;
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 1px;
+    box-shadow: 0 4px 10px rgba(255, 107, 0, 0.3);
+}
+
+.product-tag.tag-premium {
+    background: linear-gradient(135deg, #1A4D4D, #2E7D7D);
+}
+
+/* Subcategory images */
+.subcategory-header {
+    display: flex;
+    align-items: center;
+    gap: 2rem;
+    margin-bottom: 3rem;
+}
+
+.subcategory-image {
+    width: 100%;
+    max-width: 400px;
+    height: 250px;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.15);
+    flex-shrink: 0;
+}
+
+.subcategory-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+}
+
+.subcategory-image:hover img {
+    transform: scale(1.1);
+}
+
+.subcategory-info {
+    flex: 1;
+}
+
+.subcategory-title {
+    font-size: 2rem;
+    font-weight: 800;
+    color: #1A4D4D;
+    margin-bottom: 1rem;
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.subcategory-title i {
+    color: #FF8C00;
+    font-size: 1.8rem;
+}
+
+.subcategory-description {
+    color: #666;
+    font-size: 1.1rem;
+    line-height: 1.8;
+}
+
+@media (max-width: 768px) {
+    .subcategory-header {
+        flex-direction: column;
+    }
+    
+    .subcategory-image {
+        max-width: 100%;
+    }
+}
+
+    </style>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+      <nav class="navbar" id="navbar">
+        <div class="container nav-container">
+            <div class="nav-logo">
+                <a href="index.html">
+                    <img src="images/Logo2.jpg" alt="Optima Trade" class="logo-img">
+                </a>
+            </div>
+            <div class="nav-right">
+                <div class="language-selector">
+                    <button class="lang-btn active" onclick="changeLanguage('fr')" data-lang="fr">FR</button>
+                    <button class="lang-btn" onclick="changeLanguage('en')" data-lang="en">EN</button>
+                    <button class="lang-btn" onclick="changeLanguage('es')" data-lang="es">ES</button>
+                </div>
+                <button class="nav-toggle" id="navToggle">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html" class="nav-link " data-translate="nav-home">Accueil</a></li>
+                <li><a href="about.html" class="nav-link " data-translate="nav-about">À Propos</a></li>
+                <li><a href="products.html" class="nav-link active" data-translate="nav-products">Produits</a></li>
+                <li><a href="services.html" class="nav-link" data-translate="nav-services">Services</a></li>
+                <li><a href="certifications.html" class="nav-link" data-translate="nav-certifications">Certifications</a></li>
+                <li><a href="contact.html" class="nav-link" data-translate="nav-contact">Contact</a></li>
+                <li><a href="contact.html" class="btn-nav" data-translate="btn-quote">Demander un Devis</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <section class="page-hero">
+        <div class="hero-background"><div class="hero-overlay"></div></div>
+        <div class="container">
+            <div class="hero-badge">
+                <i class="fas fa-box-open"></i>
+                <span data-translate="hero-badge">Notre Catalogue</span>
+            </div>
+            <h1 class="page-title">
+                <span class="title-highlight" data-translate="hero-title-1">Découvrez Notre</span>
+                <span class="title-highlight" data-translate="hero-title-2">Gamme de Produits</span>
+            </h1>
+            <p class="page-subtitle" data-translate="hero-subtitle">Large gamme d'intrants pour l'industrie agroalimentaire</p>
+        </div>
+    </section>
+
+<section class="product-categories-overview">
+    <div class="container">
+        <h2 class="category-main-title" data-translate="product-cat-title">Catégories de Produits</h2>
+
+        <div class="product-category-grid">
+            <a href="#alcool-neutre" class="category-card">
+                <i class="fas fa-apple-alt"></i>
+                <h3 data-translate="prod-cat-food">Alimentaire</h3>
+                <p data-translate="prod-cat-food-desc">Alcools alimentaires, ingrédients et applications agroalimentaires.</p>
+            </a>
+
+            <a href="#spiritueux" class="category-card">
+                <i class="fas fa-wine-bottle"></i>
+                <h3 data-translate="prod-cat-spirits">Spiritueux en Vrac</h3>
+                <p data-translate="prod-cat-spirits-desc">Whisky, cognac, brandy, gin, rhum et autres spiritueux.</p>
+            </a>
+
+            <a href="#applications" class="category-card">
+                <i class="fas fa-cogs"></i>
+                <h3 data-translate="prod-cat-app">Applications Industrielles</h3>
+                <p data-translate="prod-cat-app-desc">Solutions techniques pour industries alimentaires et chimiques.</p>
+            </a>
+        </div>
+    </div>
+</section>
+
+<section class="products-full">
+    <div class="container">
+        <div class="section-header">
+            <span class="section-subtitle" data-translate="products-full-subtitle">Notre Catalogue</span>
+            <h2 class="section-title" data-translate="products-full-title">Produits de Qualité Certifiée</h2>
+            <p class="section-description" data-translate="products-full-description">Tous nos produits proviennent de fournisseurs certifiés, avec traçabilité complète et conformité aux normes internationales.</p>
+        </div>
+
+        <!-- ALIMENTAIRE -->
+        <div class="products-categories" id="alimentaire">
+            <div class="category-section-large">
+                <div class="category-header-main">
+                    <h2 class="category-title-main"><i class="fas fa-apple-alt"></i> <span data-translate="category-alimentaire-title">ALIMENTAIRE</span></h2>
+                    <p data-translate="category-alimentaire-desc">Solutions complètes pour l'industrie agroalimentaire</p>
+                </div>
+
+                <!-- Alcool Neutre -->
+                <div class="subcategory-section" id="alcool-neutre">
+                    <div class="subcategory-header">
+                        <div class="subcategory-image">
+                            <img src="https://images.unsplash.com/photo-1569924995012-c4c706bfcd51?w=600&h=400&fit=crop" alt="Alcool Neutre">
+                        </div>
+                        <div class="subcategory-info">
+                            <h3 class="subcategory-title"><i class="fas fa-flask"></i> <span data-translate="subcategory-alcool-neutre">Alcool Neutre</span></h3>
+                            <p class="subcategory-description" data-translate="subcategory-alcool-neutre-desc">Gamme complète d'alcools neutres de haute qualité pour l'industrie alimentaire et les spiritueux.</p>
+                        </div>
+                    </div>
+                    <div class="products-list">
+                        <div class="product-item">
+                            <div class="product-item-header">
+                                <i class="fas fa-leaf"></i>
+                                <h4 data-translate="product-alcool-bio-title">Alcool Biologique</h4>
+                            </div>
+                            <p data-translate="product-alcool-bio-desc">Alcool éthylique bio certifié, idéal pour les produits alimentaires biologiques et les boissons premium.</p>
+                            <ul>
+                                <li data-translate="product-alcool-bio-li1">Certification bio UE</li>
+                                <li data-translate="product-alcool-bio-li2">Sans OGM</li>
+                                <li data-translate="product-alcool-bio-li3">Pureté 96% vol</li>
+                                <li data-translate="product-alcool-bio-li4">Origine tracée</li>
+                            </ul>
+                            <span class="product-tag" data-translate="product-alcool-bio-tag">BIO</span>
+                        </div>
+
+                        <div class="product-item">
+                            <div class="product-item-header">
+                                <i class="fas fa-star"></i>
+                                <h4 data-translate="product-alcool-extra-title">Alcool Extra Neutre</h4>
+                            </div>
+                            <p data-translate="product-alcool-extra-desc">Qualité premium, pureté exceptionnelle pour applications alimentaires exigeantes.</p>
+                            <ul>
+                                <li data-translate="product-alcool-extra-li1">Pureté 96.5% vol</li>
+                                <li data-translate="product-alcool-extra-li2">Goût neutre garanti</li>
+                                <li data-translate="product-alcool-extra-li3">Normes ISO certifiées</li>
+                                <li data-translate="product-alcool-extra-li4">Disponible en vrac</li>
+                            </ul>
+                            <span class="product-tag tag-premium" data-translate="product-alcool-extra-tag">PREMIUM</span>
+                        </div>
+
+                        <div class="product-item">
+                            <div class="product-item-header">
+                                <i class="fas fa-seedling"></i>
+                                <h4 data-translate="product-alcool-canne-title">Alcool de Canne à Sucre</h4>
+                            </div>
+                            <p data-translate="product-alcool-canne-desc">Alcool naturel issu de canne à sucre, goût légèrement sucré et profil aromatique unique.</p>
+                            <ul>
+                                <li data-translate="product-alcool-canne-li1">100% canne à sucre</li>
+                                <li data-translate="product-alcool-canne-li2">Profil aromatique unique</li>
+                                <li data-translate="product-alcool-canne-li3">Certifications qualité</li>
+                                <li data-translate="product-alcool-canne-li4">Origine Amérique du Sud</li>
+                            </ul>
+                        </div>
+
+                        <div class="product-item">
+                            <div class="product-item-header">
+                                <i class="fas fa-wheat-awn"></i>
+                                <h4 data-translate="product-alcool-grain-title">Alcool de Grain</h4>
+                            </div>
+                            <p data-translate="product-alcool-grain-desc">Alcool de céréales premium pour spiritueux et applications alimentaires de haute qualité.</p>
+                            <ul>
+                                <li data-translate="product-alcool-grain-li1">Blé, maïs, seigle</li>
+                                <li data-translate="product-alcool-grain-li2">Qualité alimentaire</li>
+                                <li data-translate="product-alcool-grain-li3">Profil aromatique doux</li>
+                                <li data-translate="product-alcool-grain-li4">Stock permanent</li>
+                            </ul>
+                        </div>
+
+                        <div class="product-item">
+                            <div class="product-item-header">
+                                <i class="fas fa-grapes"></i>
+                                <h4 data-translate="product-alcool-raisin-title">Alcool de Raisin</h4>
+                            </div>
+                            <p data-translate="product-alcool-raisin-desc">Alcool de vin premium, idéal pour les spiritueux nobles et applications haut de gamme.</p>
+                            <ul>
+                                <li data-translate="product-alcool-raisin-li1">Origine viticole</li>
+                                <li data-translate="product-alcool-raisin-li2">Caractère fruité</li>
+                                <li data-translate="product-alcool-raisin-li3">Qualité distillerie</li>
+                                <li data-translate="product-alcool-raisin-li4">Certificats d'origine</li>
+                            </ul>
+                        </div>
+
+                        <div class="product-item">
+                            <div class="product-item-header">
+                                <i class="fas fa-apple-whole"></i>
+                                <h4 data-translate="product-alcool-betterave-title">Alcool de Betterave</h4>
+                            </div>
+                            <p data-translate="product-alcool-betterave-desc">Alcool neutre de betterave sucrière, production européenne de qualité constante.</p>
+                            <ul>
+                                <li data-translate="product-alcool-betterave-li1">Origine Europe</li>
+                                <li data-translate="product-alcool-betterave-li2">Neutralité parfaite</li>
+                                <li data-translate="product-alcool-betterave-li3">Production durable</li>
+                                <li data-translate="product-alcool-betterave-li4">Prix compétitif</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Spiritueux en Vrac -->
+                <div class="subcategory-section" id="spiritueux">
+                    <div class="subcategory-header">
+                        <div class="subcategory-image">
+                            <img src="https://images.unsplash.com/photo-1569529465841-dfecdab7503b?w=600&h=400&fit=crop" alt="Spiritueux en Vrac">
+                        </div>
+                        <div class="subcategory-info">
+                            <h3 class="subcategory-title"><i class="fas fa-wine-bottle"></i> <span data-translate="subcategory-spiritueux">Spiritueux en Vrac</span></h3>
+                            <p class="subcategory-description" data-translate="subcategory-spiritueux-desc">Spiritueux premium pour embouteilleurs : whisky, cognac, rhum, gin et plus encore.</p>
+                        </div>
+                    </div>
+                    <div class="products-list">
+                        <div class="product-item">
+                            <div class="product-item-header">
+                                <i class="fas fa-glass-whiskey"></i>
+                                <h4 data-translate="product-whisky-title">Whisky en Vrac</h4>
+                            </div>
+                            <p data-translate="product-whisky-desc">Whisky premium pour embouteilleurs et marques de spiritueux, différentes origines disponibles.</p>
+                            <ul>
+                                <li data-translate="product-whisky-li1">Scotch, Bourbon, Irish</li>
+                                <li data-translate="product-whisky-li2">Différents âges disponibles</li>
+                                <li data-translate="product-whisky-li3">Fûts ou citernes</li>
+                                <li data-translate="product-whisky-li4">Certificats d'origine</li>
+                            </ul>
+                        </div>
+
+                        <div class="product-item">
+                            <div class="product-item-header">
+                                <i class="fas fa-wine-glass-alt"></i>
+                                <h4 data-translate="product-brandy-title">Brandy</h4>
+                            </div>
+                            <p data-translate="product-brandy-desc">Eau-de-vie de vin de qualité, différentes origines et profils aromatiques riches.</p>
+                            <ul>
+                                <li data-translate="product-brandy-li1">Brandy français, espagnol</li>
+                                <li data-translate="product-brandy-li2">VSOP, XO disponibles</li>
+                                <li data-translate="product-brandy-li3">Profils aromatiques riches</li>
+                                <li data-translate="product-brandy-li4">Disponible en vrac</li>
+                            </ul>
+                        </div>
+
+                        <div class="product-item">
+                            <div class="product-item-header">
+                                <i class="fas fa-gem"></i>
+                                <h4 data-translate="product-cognac-title">Cognac</h4>
+                            </div>
+                            <p data-translate="product-cognac-desc">Cognac authentique de la région de Cognac, France, qualité premium garantie.</p>
+                            <ul>
+                                <li data-translate="product-cognac-li1">VS, VSOP, XO</li>
+                                <li data-translate="product-cognac-li2">AOC Cognac garantie</li>
+                                <li data-translate="product-cognac-li3">Qualité premium</li>
+                                <li data-translate="product-cognac-li4">Livraison sécurisée</li>
+                            </ul>
+                            <span class="product-tag tag-premium" data-translate="product-cognac-tag">PREMIUM</span>
+                        </div>
+
+                        <div class="product-item">
+                            <div class="product-item-header">
+                                <i class="fas fa-wine-glass"></i>
+                                <h4 data-translate="product-armagnac-title">Armagnac</h4>
+                            </div>
+                            <p data-translate="product-armagnac-desc">Eau-de-vie de Gascogne, caractère unique et authentique, terroir d'exception.</p>
+                            <ul>
+                                <li data-translate="product-armagnac-li1">AOC Armagnac</li>
+                                <li data-translate="product-armagnac-li2">Différents millésimes</li>
+                                <li data-translate="product-armagnac-li3">Terroir authentique</li>
+                                <li data-translate="product-armagnac-li4">Vrac ou fûts</li>
+                            </ul>
+                        </div>
+
+                        <div class="product-item">
+                            <div class="product-item-header">
+                                <i class="fas fa-cocktail"></i>
+                                <h4 data-translate="product-rhum-title">Rhum</h4>
+                            </div>
+                            <p data-translate="product-rhum-desc">Rhum agricole et traditionnel, origine Caraïbes et Amérique du Sud, volumes importants.</p>
+                            <ul>
+                                <li data-translate="product-rhum-li1">Rhum blanc, ambré, vieux</li>
+                                <li data-translate="product-rhum-li2">Agricole ou traditionnel</li>
+                                <li data-translate="product-rhum-li3">Origines multiples</li>
+                                <li data-translate="product-rhum-li4">Volumes importants disponibles</li>
+                            </ul>
+                        </div>
+
+                        <div class="product-item">
+                            <div class="product-item-header">
+                                <i class="fas fa-tree"></i>
+                                <h4 data-translate="product-gin-title">Gin</h4>
+                            </div>
+                            <p data-translate="product-gin-desc">Gin London Dry et autres styles pour embouteilleurs, botaniques de qualité.</p>
+                            <ul>
+                                <li data-translate="product-gin-li1">London Dry, Plymouth, Old Tom</li>
+                                <li data-translate="product-gin-li2">Botaniques de qualité</li>
+                                <li data-translate="product-gin-li3">Personnalisation possible</li>
+                                <li data-translate="product-gin-li4">Disponible en vrac</li>
+                            </ul>
+                        </div>
+
+                        <div class="product-item">
+                            <div class="product-item-header">
+                                <i class="fas fa-wine-bottle"></i>
+                                <h4 data-translate="product-malt-title">Vin de Malt</h4>
+                            </div>
+                            <p data-translate="product-malt-desc">Base pour whisky et spiritueux de malt, qualité distillerie professionnelle.</p>
+                            <ul>
+                                <li data-translate="product-malt-li1">Base neutre de malt</li>
+                                <li data-translate="product-malt-li2">Qualité distillerie</li>
+                                <li data-translate="product-malt-li3">Origine UK/Europe</li>
+                                <li data-translate="product-malt-li4">Citernes disponibles</li>
+                            </ul>
+                        </div>
+
+                        <div class="product-item">
+                            <div class="product-item-header">
+                                <i class="fas fa-pepper-hot"></i>
+                                <h4 data-translate="product-tequila-title">Tequila</h4>
+                            </div>
+                            <p data-translate="product-tequila-desc">Tequila 100% agave, origine Jalisco, Mexique, certification NOM authentique.</p>
+                            <ul>
+                                <li data-translate="product-tequila-li1">Blanco, Reposado, Añejo</li>
+                                <li data-translate="product-tequila-li2">100% agave bleu</li>
+                                <li data-translate="product-tequila-li3">Certification NOM</li>
+                                <li data-translate="product-tequila-li4">Vrac pour embouteilleurs</li>
+                            </ul>
+                            <span class="product-tag" data-translate="product-tequila-tag">MEXIQUE</span>
+                        </div>
+
+                        <div class="product-item">
+                            <div class="product-item-header">
+                                <i class="fas fa-fire"></i>
+                                <h4 data-translate="product-vodka-title">Vodka</h4>
+                            </div>
+                            <p data-translate="product-vodka-desc">Vodka premium ultra-pure, différentes origines et méthodes de distillation.</p>
+                            <ul>
+                                <li data-translate="product-vodka-li1">Triple distillation</li>
+                                <li data-translate="product-vodka-li2">Pureté exceptionnelle</li>
+                                <li data-translate="product-vodka-li3">Origine Europe de l'Est</li>
+                                <li data-translate="product-vodka-li4">Personnalisation possible</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Applications -->
+                <div class="subcategory-section" id="applications">
+                    <div class="subcategory-header">
+                        <div class="subcategory-image">
+                            <img src="https://images.unsplash.com/photo-1581093588401-fbb62a02f120?w=600&h=400&fit=crop" alt="Applications Industrielles">
+                        </div>
+                        <div class="subcategory-info">
+                            <h3 class="subcategory-title"><i class="fas fa-cogs"></i> <span data-translate="subcategory-applications">Applications Industrielles</span></h3>
+                            <p class="subcategory-description" data-translate="subcategory-applications-desc">Solutions techniques spécialisées pour industries alimentaires, pharmaceutiques et cosmétiques.</p>
+                        </div>
+                    </div>
+                    <div class="products-list">
+                        <div class="product-item">
+                            <div class="product-item-header">
+                                <i class="fas fa-bottle-droplet"></i>
+                                <h4 data-translate="product-vinaigre-title">Alcool pour Vinaigre</h4>
+                            </div>
+                            <p data-translate="product-vinaigre-desc">Alcool spécialement adapté à la production de vinaigre de qualité alimentaire.</p>
+                            <ul>
+                                <li data-translate="product-vinaigre-li1">Pureté optimale pour fermentation</li>
+                                <li data-translate="product-vinaigre-li2">Origines variées (vin, céréales)</li>
+                                <li data-translate="product-vinaigre-li3">Certificats alimentaires</li>
+                                <li data-translate="product-vinaigre-li4">Livraison citerne ou IBC</li>
+                            </ul>
+                        </div>
+
+                        <div class="product-item">
+                            <div class="product-item-header">
+                                <i class="fas fa-spray-can"></i>
+                                <h4 data-translate="product-aromatisants-title">Agents Aromatisants</h4>
+                            </div>
+                            <p data-translate="product-aromatisants-desc">Alcool support pour arômes alimentaires et boissons, neutralité parfaite garantie.</p>
+                            <ul>
+                                <li data-translate="product-aromatisants-li1">Neutre, sans goût résiduel</li>
+                                <li data-translate="product-aromatisants-li2">Compatible tous arômes</li>
+                                <li data-translate="product-aromatisants-li3">Qualité pharmaceutique disponible</li>
+                                <li data-translate="product-aromatisants-li4">Traçabilité complète</li>
+                            </ul>
+                        </div>
+
+                        <div class="product-item">
+                            <div class="product-item-header">
+                                <i class="fas fa-candy-cane"></i>
+                                <h4 data-translate="product-confiserie-title">Alcool pour Confiserie</h4>
+                            </div>
+                            <p data-translate="product-confiserie-desc">Alcool alimentaire pour chocolats, bonbons et produits de confiserie fine.</p>
+                            <ul>
+                                <li data-translate="product-confiserie-li1">Grade confiserie</li>
+                                <li data-translate="product-confiserie-li2">Sans résidu</li>
+                                <li data-translate="product-confiserie-li3">Normes alimentaires strictes</li>
+                                <li data-translate="product-confiserie-li4">Conditionnement adapté</li>
+                            </ul>
+                        </div>
+
+                        <div class="product-item">
+                            <div class="product-item-header">
+                                <i class="fas fa-prescription-bottle"></i>
+                                <h4 data-translate="product-pharma-title">Alcool Pharmaceutique</h4>
+                            </div>
+                            <p data-translate="product-pharma-desc">Éthanol de qualité pharmaceutique pour teintures, extraits et préparations médicinales.</p>
+                            <ul>
+                                <li data-translate="product-pharma-li1">Grade pharmacopée</li>
+                                <li data-translate="product-pharma-li2">Certificats Ph. Eur.</li>
+                                <li data-translate="product-pharma-li3">Traçabilité batch</li>
+                                <li data-translate="product-pharma-li4">Analyses complètes</li>
+                            </ul>
+                            <span class="product-tag tag-premium" data-translate="product-pharma-tag">PHARMA</span>
+                        </div>
+
+                        <div class="product-item">
+                            <div class="product-item-header">
+                                <i class="fas fa-flask-vial"></i>
+                                <h4 data-translate="product-cosmetique-title">Alcool pour Cosmétique</h4>
+                            </div>
+                            <p data-translate="product-cosmetique-desc">Éthanol cosmétique pour parfums, lotions et produits de soins personnels.</p>
+                            <ul>
+                                <li data-translate="product-cosmetique-li1">Grade cosmétique</li>
+                                <li data-translate="product-cosmetique-li2">Conformité REACH</li>
+                                <li data-translate="product-cosmetique-li3">Bio disponible</li>
+                                <li data-translate="product-cosmetique-li4">Dossiers réglementaires complets</li>
+                            </ul>
+                        </div>
+
+                        <div class="product-item">
+                            <div class="product-item-header">
+                                <i class="fas fa-vial"></i>
+                                <h4 data-translate="product-technique-title">Alcool Technique</h4>
+                            </div>
+                            <p data-translate="product-technique-desc">Alcool pour applications industrielles, nettoyage et processus techniques.</p>
+                            <ul>
+                                <li data-translate="product-technique-li1">Différentes puretés</li>
+                                <li data-translate="product-technique-li2">Volume industriel</li>
+                                <li data-translate="product-technique-li3">Prix compétitif</li>
+                                <li data-translate="product-technique-li4">Livraison flexible</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+    <section class="certifications-info">
+        <div class="container">
+            <div class="cert-content">
+                <h2><i class="fas fa-certificate"></i> <span data-translate="cert-title">Certifications et Conformité</span></h2>
+                <p data-translate="cert-text">Tous nos produits sont certifiés et conformes aux normes:</p>
+                <div class="cert-badges">
+                    <span class="cert-badge">ISO 9001</span>
+                    <span class="cert-badge">HACCP</span>
+                    <span class="cert-badge">FDA</span>
+                    <span class="cert-badge">CE</span>
+                    <span class="cert-badge">BIO</span>
+                </div>
+                <a href="certifications.html" class="btn btn-primary" data-translate="cert-btn">Voir Toutes les Certifications</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-col">
+                    <img src="images/Logo2.jpg" alt="Optima Trade" class="footer-logo">
+                    <p class="footer-description" data-translate="footer-description">Votre partenaire de confiance en approvisionnement industriel. Improve your business with Optima Trade.</p>
+                    <div class="social-links">
+                        <a href="#" class="social-link" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                        <a href="#" class="social-link" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="social-link" aria-label="Facebook"><i class="fab fa-facebook"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4 class="footer-title" data-translate="footer-nav-title">Navigation</h4>
+                    <ul class="footer-links">
+                        <li><a href="index.html" data-translate="nav-home">Accueil</a></li>
+                        <li><a href="about.html" data-translate="nav-about">À Propos</a></li>
+                        <li><a href="products.html" data-translate="nav-products">Produits</a></li>
+                        <li><a href="services.html" data-translate="nav-services">Services</a></li>
+                        <li><a href="certifications.html" data-translate="nav-certifications">Certifications</a></li>
+                        <li><a href="contact.html" data-translate="nav-contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4 class="footer-title" data-translate="footer-presence-title">Notre Présence</h4>
+                    <ul class="footer-links">
+                        <li>🇨🇲 <span data-translate="country-cameroon">Cameroun</span></li>
+                        <li>🇨🇮 <span data-translate="country-ivory">Côte d'Ivoire</span></li>
+                        <li>🇲🇱 <span data-translate="country-mali">Mali</span></li>
+                        <li>🇸🇳 <span data-translate="country-senegal">Sénégal</span></li>
+                        <li>🇨🇬 <span data-translate="country-congo">Congo</span></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4 class="footer-title" data-translate="footer-contact-title">Contact</h4>
+                    <ul class="footer-contact">
+                        <li><i class="fas fa-map-marker-alt"></i> Douala, Deido Grand Moulin face Quifeurou</li>
+                        <li><i class="fas fa-phone"></i> +237 656 353 555</li>
+                        <li><i class="fas fa-envelope"></i> contact@optimaexpertise.com</li>
+                        <li><i class="fas fa-clock"></i> <span data-translate="footer-hours">Lun-Ven: 8h00-17h00</span></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; <span id="currentYear">2025</span> Optima Trade. <span data-translate="footer-rights">Tous droits réservés</span>.</p>
+            </div>
+        </div>
+    </footer>
+    
+    <script src="JS/script4.js"></script>
+</body>
+</html>

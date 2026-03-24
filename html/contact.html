@@ -1,0 +1,682 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - Optima Trade</title>
+    <link rel="stylesheet" href="css/styles-updated.css">
+    <style>
+        /* Background */
+        body {
+            position: relative;
+            background: linear-gradient(to bottom, #F8FCFF 0%, #EFF6FB 100%);
+        }
+        
+        body::before {
+            content: '';
+            position: fixed;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            width: 60%;
+            height: 60%;
+            background-image: url('data:image/webp;base64,UklGRsgFAABXRUJQVlA4WAoAAAAgAAAAYwEAswEASUNDUMgBAAAAAAHIAAAAAAQwAABtbnRyUkdCIFhZWiAH4AABAAEAAAAAAABhY3NwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQAA9tYAAQAAAADTLQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAlkZXNjAAAA8AAAACRyWFlaAAABFAAAABRnWFlaAAABKAAAABRiWFlaAAABPAAAABR3dHB0AAABUAAAABRyVFJDAAABZAAAAChnVFJDAAABZAAAAChiVFJDAAABZAAAAChjcHJ0AAABjAAAADxtbHVjAAAAAAAAAAEAAAAMZW5VUwAAAAgAAAAcAHMAUgBHAEJYWVogAAAAAAAAb6IAADj1AAADkFhZWiAAAAAAAABimQAAt4UAABjaWFlaIAAAAAAAACSgAAAPhAAAts9YWVogAAAAAAAA9tYAAQAAAADTLXBhcmEAAAAAAAQAAAACZmYAAPKnAAANWQAAE9AAAApbAAAAAAAAAABtbHVjAAAAAAAAAAEAAAAMZW5VUwAAACAAAAAcAEcAbwBvAGcAbABlACAASQBuAGMALgAgADIAMAAxADZWUDgg2gMAABBQAJ0BKmQBtAE+USSPRqOmIaEgkcnowAoJaW78Idj6yT5JuAdGSlVSntnjE7+3T4AGpcKTOi/REXCkzov0RFwpM6L9ERcKTOi/REXCkzov0RFwpM6L9ERcKTJGqQcZ7UHIWp0Y/ZxUHVr5e0NJ/1H0M/NlD/Xy/s4qDq18nRlEAbGfVQd9KDq18v7OIFWfL8GIfQ6tfL+zioOrWK870wQ4C36IM6L9ERcKTOhapWJ3rBOrskYccBFETIDabPyDl8v7OKWPRaGL4bsJdpZQoCmNk3mgRE8KR6FaQVJ30u81e+Z0lEtE6zBcftco0gbveNNe+FKDqvsmpkRW52wTfkTPIFT8RxvEzH5OalQLfnovrbjGT/3P5StpSPsUpiAQEfAX6H0+Ym+MdbDElTDW0LNYDn6UHTymisBSWuhY+sev5fVAdF8YhBCxRkEyynxj9iDxuLmGP1no3wkEafzFLoaNN0B4lERalUmOrXy/jPXvMqgmWOUwyU99KURS7/zvgfuTVbvKS181VnFQa9ARuG5PJkWEXBs3bA+PZUbBNVoy3dwia+X8nlVPEWiF5BmC0EFJG/Vsv3SR+hIieDlriXPyDq1lUtXo5RVlaaQ3QtlVniIuDD6pwWlO7IFUKSWRIoSg4emkkCeKTOi+xH1P9dZjueX9mtSwmLRR+P4x+zWKx8xnMlBtqZfSf2mQvb3oGNGPMX4x+zWxmCMPyBDhH2k0uqmf5ksGrJ6X0/8k9GP2cVBtFvXoMIuLI7ISDK9aUwzPgrimg35eMKipOuIvxj9nFIiM9gyIR7h20nQWNy+LMqEiLhSZ0X6Ikc7V/6UHVr5f2cVB1a+X9nFQdWvl/ZxUHVr5f2cU/gAA/vowAAAK1szihWes9mpExwehWxDjni4hzBtBeNdTMb/NVHsPP4a/gZzd65IehdsTGaL5BfKM8lT7/NnKbqmVo3I/yU17beotFhya/aBq+ARGkjCggdVD83VxyJEYOXs1o4i0I8fHgiu4IQnRazH2Ur97EchxsaPjNMsLkLI7kKBjH4nI9qlGB/C+mxwEKeoehg5P4ImbbLUS8r4MYyxwGVU0UNgE7Z7b5UNPE2ONAlnmUqSdGdoMeo9okbfs8n3MpQ3/8MV5qeeQVA/ZeX0TCLb2mJEYTZpS407mF0NXesKDM5+IT9GEtahZOCSFN11g+0/K1mm9BeLViHYwnYoNhS1pIT0DtSU7kQCfk3TX0bHcXCNoFc4ZQNCEONGXY+3Usr+UjD0BOeappl3AkD833HLsoClaCUfmxvGbCbdbdFgJK4kJbOgxmii5OAAAAAAA');
+            background-repeat: no-repeat;
+            background-position: center;
+            background-size: contain;
+            opacity: 0.03;
+            z-index: 0;
+            pointer-events: none;
+        }
+        
+        nav, section, footer {
+            position: relative;
+            z-index: 1;
+        }
+
+        /* HERO SECTION */
+        .page-hero {
+            position: relative;
+            min-height: 60vh;
+            display: flex;
+            align-items: center;
+            padding-top: 100px;
+            overflow: hidden;
+        }
+
+        .page-hero .hero-background::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: url('images/logo.jpeg') center center / cover no-repeat;
+            filter: brightness(0.4);
+        }
+
+        .hero-overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: 
+                linear-gradient(135deg, 
+                    rgba(100, 194, 194, 0.85) 0%,
+                    rgba(46, 125, 125, 0.8) 30%,
+                    rgba(26, 77, 77, 0.85) 70%,
+                    rgba(10, 46, 61, 0.9) 100%);
+        }
+
+        .page-hero .container {
+            position: relative;
+            z-index: 1;
+            text-align: center;
+        }
+
+        .page-hero .hero-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            background: rgba(255, 140, 0, 0.2);
+            border: 1px solid rgba(255, 140, 0, 0.5);
+            padding: 0.5rem 1.2rem;
+            border-radius: 50px;
+            margin-bottom: 1.5rem;
+            backdrop-filter: blur(10px);
+        }
+
+        .page-hero .hero-badge i {
+            color: #FF8C00;
+            font-size: 0.9rem;
+        }
+
+        .page-hero .hero-badge span {
+            color: white;
+            font-size: 0.85rem;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .page-hero .page-title {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .page-hero .title-main {
+            font-size: 2.2rem;
+            font-weight: 300;
+            color: white;
+            letter-spacing: -1px;
+            line-height: 1.2;
+        }
+
+        .page-hero .title-highlight {
+            font-size: 3.2rem;
+            font-weight: 800;
+            background: linear-gradient(135deg, #FF8C00 0%, #FFB347 50%, #64C2C2 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            letter-spacing: -2px;
+            line-height: 1.1;
+        }
+
+        .page-hero .page-subtitle {
+            font-size: 1.15rem;
+            color: rgba(255, 255, 255, 0.9);
+            margin-top: 1.5rem;
+            line-height: 1.9;
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        /* COUNTRIES GRID - 5 par ligne */
+        .countries-grid {
+            display: grid;
+            grid-template-columns: repeat(5, 1fr);
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+
+        .country-card {
+            text-align: center;
+            padding: 1.5rem;
+            background: white;
+            border-radius: 16px;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+        }
+
+        .country-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 12px 30px rgba(255, 107, 0, 0.2);
+        }
+
+        .flag-icon {
+            font-size: 48px;
+            display: block;
+            margin: 0 auto 1rem;
+            width: 72px;
+            height: 54px;
+            border-radius: 8px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+            transition: all 0.3s ease;
+        }
+
+        .country-card:hover .flag-icon {
+            transform: scale(1.1);
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+        }
+
+        .country-card h3 {
+            font-size: 1.1rem;
+            font-weight: 700;
+            color: #1A4D4D;
+            margin-bottom: 0.5rem;
+        }
+
+        .country-status {
+            color: #FF8C00;
+            font-weight: 600;
+            font-size: 0.9rem;
+            margin-bottom: 0.3rem;
+        }
+
+        .country-location {
+            color: #666;
+            font-size: 0.85rem;
+        }
+
+        /* ROADMAP - Amélioré et responsive */
+        .roadmap-timeline {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+
+        .roadmap-step {
+            position: relative;
+            background: white;
+            padding: 2rem;
+            border-radius: 16px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+            transition: all 0.3s ease;
+        }
+
+        .roadmap-step:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 12px 30px rgba(255, 107, 0, 0.2);
+        }
+
+        .step-number {
+            position: absolute;
+            top: -15px;
+            left: 20px;
+            background: linear-gradient(135deg, #FF6B00, #FF8C00);
+            color: white;
+            width: 45px;
+            height: 45px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 800;
+            font-size: 1.1rem;
+            box-shadow: 0 4px 15px rgba(255, 107, 0, 0.3);
+        }
+
+        .step-icon {
+            width: 70px;
+            height: 70px;
+            background: linear-gradient(135deg, rgba(100, 194, 194, 0.1), rgba(100, 194, 194, 0.2));
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 1.5rem;
+        }
+
+        .step-icon i {
+            font-size: 2rem;
+            color: #1A4D4D;
+        }
+
+        .step-content h3 {
+            font-size: 1.3rem;
+            font-weight: 700;
+            color: #1A4D4D;
+            margin-bottom: 0.8rem;
+            text-align: center;
+        }
+
+        .step-content p {
+            color: #666;
+            line-height: 1.7;
+            text-align: center;
+            font-size: 0.95rem;
+        }
+
+        .step-arrow {
+            display: none;
+        }
+
+       /* === MENU RESPONSIVE (FORCÉ) === */
+@media screen and (max-width: 992px) {
+  /* Style du bouton hamburger */
+  .nav-toggle {
+    display: flex !important;
+    flex-direction: column;
+    justify-content: space-around;
+    width: 30px;
+    height: 30px;
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    padding: 0;
+    z-index: 10;
+  }
+  .nav-toggle span {
+    width: 100%;
+    height: 3px;
+    background: #1A4D4D; /* couleur des traits */
+    border-radius: 3px;
+    transition: 0.3s;
+  }
+
+  /* Menu masqué par défaut */
+  .nav-menu {
+    display: none !important;
+    flex-direction: column;
+    width: 100%;
+    position: absolute;
+    top: 70px;
+    left: 0;
+    background: white;
+    padding: 1rem 0;
+    box-shadow: 0 5px 10px rgba(0,0,0,0.1);
+    z-index: 9;
+  }
+  .nav-menu.active {
+    display: flex !important;
+  }
+  .nav-menu li {
+    text-align: center;
+    width: 100%;
+  }
+  .nav-menu li a {
+    display: block;
+    padding: 1rem;
+    border-bottom: 1px solid #eee;
+  }
+}
+
+@media screen and (min-width: 993px) {
+  .nav-toggle {
+    display: none !important;
+  }
+  .nav-menu {
+    display: flex !important;
+    position: static;
+    box-shadow: none;
+    background: transparent;
+  }
+}
+    </style>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/flag-icons/css/flag-icons.min.css">
+</head>
+<body>
+    <nav class="navbar" id="navbar">
+        <div class="container nav-container">
+            <div class="nav-logo">
+                <a href="index.html">
+                     <img src="images/Logo2.jpg" alt="Optima Trade" class="logo-img">
+                </a>
+            </div>
+            <div class="nav-right">
+                <div class="language-selector">
+                    <button class="lang-btn active" onclick="changeLanguage('fr')" data-lang="fr">FR</button>
+                    <button class="lang-btn" onclick="changeLanguage('en')" data-lang="en">EN</button>
+                    <button class="lang-btn" onclick="changeLanguage('es')" data-lang="es">ES</button>
+                </div>
+                <button class="nav-toggle" id="navToggle">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html" class="nav-link" data-translate="nav-home">Accueil</a></li>
+                <li><a href="about.html" class="nav-link" data-translate="nav-about">À Propos</a></li>
+                <li><a href="products.html" class="nav-link" data-translate="nav-products">Produits</a></li>
+                <li><a href="services.html" class="nav-link" data-translate="nav-services">Services</a></li>
+                <li><a href="certifications.html" class="nav-link" data-translate="nav-certifications">Certifications</a></li>
+                <li><a href="contact.html" class="nav-link active" data-translate="nav-contact">Contact</a></li>
+                <li><a href="contact.html" class="btn-nav" data-translate="btn-quote">Demander un Devis</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <section class="page-hero">
+        <div class="hero-background"><div class="hero-overlay"></div></div>
+        <div class="container">
+            <div class="hero-badge">
+                <i class="fas fa-envelope"></i>
+                <span data-translate="hero-badge">Parlons Affaires</span>
+            </div>
+            <h1 class="page-title">
+                <span class="title-highlight" data-translate="hero-title1">Besoin d'un Devis ?</span>
+                <span class="title-highlight" data-translate="hero-title2">Contactez-Nous</span>
+            </h1>
+            <p class="page-subtitle" data-translate="hero-sub">Une question, une demande de devis ou un besoin spécifique ? Nous sommes à votre écoute</p>
+        </div>
+    </section>
+
+    <!-- Roadmap Process Section -->
+    <section class="process-roadmap">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle" data-translate="process-sub">Notre Processus</span>
+                <h2 class="section-title" data-translate="process-title">Comment Nous Travaillons Avec Vous</h2>
+                <p class="section-description" data-translate="process-desc">Un processus simple et efficace pour répondre à vos besoins d'approvisionnement</p>
+            </div>
+            
+            <div class="roadmap-timeline">
+                <div class="roadmap-step">
+                    <div class="step-number">01</div>
+                    <div class="step-icon">
+                        <i class="fas fa-comments"></i>
+                    </div>
+                    <div class="step-content">
+                        <h3 data-translate="step1-title">Premier Contact</h3>
+                        <p data-translate="step1-desc">Vous nous contactez par téléphone, email ou via notre formulaire pour nous exposer vos besoins</p>
+                    </div>
+                </div>
+
+                <div class="roadmap-step">
+                    <div class="step-number">02</div>
+                    <div class="step-icon">
+                        <i class="fas fa-clipboard-list"></i>
+                    </div>
+                    <div class="step-content">
+                        <h3 data-translate="step2-title">Analyse des Besoins</h3>
+                        <p data-translate="step2-desc">Notre équipe analyse vos besoins spécifiques : volumes, qualité, certifications requises, délais</p>
+                    </div>
+                </div>
+
+                <div class="roadmap-step">
+                    <div class="step-number">03</div>
+                    <div class="step-icon">
+                        <i class="fas fa-search-dollar"></i>
+                    </div>
+                    <div class="step-content">
+                        <h3 data-translate="step3-title">Sourcing & Négociation</h3>
+                        <p  data-translate="step3-desc">Nous identifions les meilleurs fournisseurs et négocions les conditions optimales pour vous</p>
+                    </div>
+                </div>
+
+                <div class="roadmap-step">
+                    <div class="step-number">04</div>
+                    <div class="step-icon">
+                        <i class="fas fa-file-invoice-dollar"></i>
+                    </div>
+                    <div class="step-content">
+                        <h3 data-translate="step4-title">Proposition & Devis</h3>
+                        <p data-translate="step4-desc">Vous recevez une proposition détaillée avec prix, spécifications techniques et délais de livraison</p>
+                    </div>
+                </div>
+
+                <div class="roadmap-step">
+                    <div class="step-number">05</div>
+                    <div class="step-icon">
+                        <i class="fas fa-handshake"></i>
+                    </div>
+                    <div class="step-content">
+                        <h3 data-translate="step5-title">Validation & Commande</h3>
+                        <p data-translate="step5-desc">Après votre validation, nous lançons la commande auprès de nos fournisseurs certifiés</p>
+                    </div>
+                </div>
+
+                <div class="roadmap-step">
+                    <div class="step-number">06</div>
+                    <div class="step-icon">
+                        <i class="fas fa-truck-loading"></i>
+                    </div>
+                    <div class="step-content">
+                        <h3  data-translate="step6-title">Suivi Logistique</h3>
+                        <p data-translate="step6-desc">Nous assurons le suivi complet : transport, douane, documentation et contrôle qualité</p>
+                    </div>
+                </div>
+
+                
+            </div>
+        </div>
+    </section>
+
+    <section class="contact-section">
+        <div class="container">
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <h3 data-translate="contact-title">Nos Coordonnées</h3>
+                    <p data-translate="contact-desc">Notre équipe est à votre disposition pour vous proposer les meilleures solutions d'approvisionnement.</p>
+                    
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <div class="contact-item-text">
+                                <h4 data-translate="contact-address">Adresse</h4>
+                                <p>Douala, Deido Grand Moulin<br>Face Quifeurou<br>Cameroun</p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-item">
+                            <i class="fas fa-phone"></i>
+                            <div class="contact-item-text">
+                                <h4 data-translate="contact-phone">Téléphone / WhatsApp</h4>
+                                <p>+237 656 353 555</p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-item">
+                            <i class="fas fa-envelope"></i>
+                            <div class="contact-item-text">
+                                <h4 data-translate="contact-email">Email</h4>
+                                <p>contact@optimaexpertise.com</p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-item">
+                            <i class="fas fa-clock"></i>
+                            <div class="contact-item-text">
+                                <h4 data-translate="contact-hours">Horaires d'Ouverture</h4>
+                                <p data-translate="contact-hours-value">Lundi – Vendredi<br>8h00 à 17h00</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-notice">
+                        <i class="fas fa-info-circle"></i>
+                        <p data-translate="contact-response">Nous répondons à toutes les demandes sous 24 à 48 heures.</p>
+                    </div>
+                </div>
+                
+                <div class="contact-form">
+                    <h3 data-translate="form-title">Envoyez-nous un Message</h3>
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <label for="name" data-translate="form-name">Nom Complet *</label>
+                            <input type="text" id="name" name="name" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="email" data-translate="form-email">Email *</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="phone" data-translate="form-phone">Téléphone</label>
+                            <input type="tel" id="phone" name="phone">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="company" data-translate="form-company">Entreprise *</label>
+                            <input type="text" id="company" name="company" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="subject" data-translate="form-subject">Sujet</label>
+                            <select id="subject" name="subject">
+                                <option value=""data-translate="form-select">Sélectionnez un sujet</option>
+                                <option value="devis" data-translate="form-devis">Demande de Devis</option>
+                                <option value="info" data-translate="form-info">Information Produit</option>
+                                <option value="partenariat" data-translate="form-partnership">Partenariat</option>
+                                <option value="autre" data-translate="form-other">Autre</option>
+                            </select>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="message" data-translate="form-message">Message *</label>
+                            <textarea id="message" name="message" required></textarea>
+                        </div>
+                        
+                        <button type="submit" class="btn btn-primary" >
+                            <i class="fas fa-paper-plane"></i> <span data-translate="form-send">Envoyer le Message</span>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="location-map">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle" data-translate="map-sub">Notre Présence Internationale</span>
+                <h2 class="section-title" data-translate="map-title">Où Nous Trouver</h2>
+            </div>
+            <div class="countries-grid">
+                <div class="country-card">
+                    <span class="flag-icon fi fi-cm"></span>
+                    <h3 data-translate="country-cm">Cameroun</h3>
+                    <p class="country-status" data-translate="country-hq">Siège Social</p>
+                    <p class="country-location">Douala, Deido</p>
+                </div>
+                <div class="country-card">
+                    <span class="flag-icon fi fi-ci"></span>
+                    <h3 data-translate="country-ci">Côte d'Ivoire</h3>
+                    <p class="country-status" data-translate="country-active">Clients actifs</p>
+                </div>
+                <div class="country-card">
+                    <span class="flag-icon fi fi-ml"></span>
+                    <h3>Mali</h3>
+                    <p class="country-status">Clients actifs</p>
+                </div>
+                <div class="country-card">
+                    <span class="flag-icon fi fi-sn"></span>
+                    <h3>Sénégal</h3>
+                    <p class="country-status">Clients actifs</p>
+                </div>
+                <div class="country-card">
+                   <span class="flag-icon fi fi-cg"></span>
+                    <h3>Congo</h3>
+                    <p class="country-status">Clients actifs</p>
+                </div>
+                <div class="country-card">
+                    <span class="flag-icon fi fi-cn"></span>
+                    <h3>Chine</h3>
+                    <p class="country-status">Clients actifs</p>
+                </div>
+                <div class="country-card">
+                    <span class="flag-icon fi fi-fr"></span>
+                    <h3>France</h3>
+                    <p class="country-status">Clients actifs</p>
+                </div>
+                <div class="country-card">
+                    <span class="flag-icon fi fi-in"></span>
+                    <h3>Inde</h3>
+                    <p class="country-status">Clients actifs</p>
+                </div>
+                <div class="country-card">
+                    <span class="flag-icon fi fi-tr"></span>
+                    <h3>Turquie</h3>
+                    <p class="country-status">Clients actifs</p>
+                </div>
+                <div class="country-card">
+                    <span class="flag-icon fi fi-td"></span>
+                    <h3>Tchad</h3>
+                    <p class="country-status">Clients actifs</p>
+                </div>
+            </div>   
+        </div>
+    </section>
+
+    <section class="cta-section">
+        <div class="container">
+            <div class="cta-content">
+                <h2 data-translate="cta-title">Prêt à Démarrer ?</h2>
+                <p data-translate="cta-desc">Rejoignez les nombreuses entreprises qui nous font confiance pour leur approvisionnement</p>
+                <div class="cta-buttons">
+                    <a href="tel:+237656353555" class="btn btn-primary"><i class="fas fa-phone"></i> Appelez-Nous</a>
+                    <a href="mailto:contact@optimaexpertise.com" class="btn btn-secondary"><i class="fas fa-envelope"></i> Envoyez un Email</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-col">
+                    <img src="images/Logo2.jpg" alt="Optima Trade" class="footer-logo">
+                    <p class="footer-description" data-translate="footer-description">Votre partenaire de confiance en approvisionnement industriel. Improve your business with Optima Trade.</p>
+                    <div class="social-links">
+                        <a href="#" class="social-link" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                        <a href="#" class="social-link" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="social-link" aria-label="Facebook"><i class="fab fa-facebook"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4 class="footer-title" data-translate="footer-nav-title">Navigation</h4>
+                    <ul class="footer-links">
+                        <li><a href="index.html" data-translate="nav-home">Accueil</a></li>
+                        <li><a href="about.html" data-translate="nav-about">À Propos</a></li>
+                        <li><a href="products.html" data-translate="nav-products">Produits</a></li>
+                        <li><a href="services.html" data-translate="nav-services">Services</a></li>
+                        <li><a href="certifications.html" data-translate="nav-certifications">Certifications</a></li>
+                        <li><a href="contact.html" data-translate="nav-contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4 class="footer-title" data-translate="footer-presence-title">Notre Présence</h4>
+                    <ul class="footer-links">
+                        <li>🇨🇲 <span data-translate="country-cameroon">Cameroun</span></li>
+                        <li>🇨🇮 <span data-translate="country-ivory">Côte d'Ivoire</span></li>
+                        <li>🇲🇱 <span data-translate="country-mali">Mali</span></li>
+                        <li>🇸🇳 <span data-translate="country-senegal">Sénégal</span></li>
+                        <li>🇨🇬 <span data-translate="country-congo">Congo</span></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4 class="footer-title" data-translate="footer-contact-title">Contact</h4>
+                    <ul class="footer-contact">
+                        <li><i class="fas fa-map-marker-alt"></i> Douala, Deido Grand Moulin face Quifeurou</li>
+                        <li><i class="fas fa-phone"></i> +237 656 353 555</li>
+                        <li><i class="fas fa-envelope"></i> contact@optimaexpertise.com</li>
+                        <li><i class="fas fa-clock"></i> <span data-translate="footer-hours">Lun-Ven: 8h00-17h00</span></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; <span id="currentYear">2025</span> Optima Trade. <span data-translate="footer-rights">Tous droits réservés</span>.</p>
+            </div>
+        </div>
+    </footer>
+    <script src="JS/scriptCM.js"></script>
+</body>
+</html>

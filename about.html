@@ -1,0 +1,857 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>À Propos - Optima Trade</title>
+    <link rel="stylesheet" href="css/styles-updated.css">
+    <link rel="stylesheet" href="css/hero-styles.css">
+
+    <style>
+        /* Watermark background */
+        body {
+            position: relative;
+            background: linear-gradient(to bottom, #F8FCFF 0%, #EFF6FB 100%);
+        }
+        
+        body::before {
+            content: '';
+            position: fixed;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            width: 60%;
+            height: 60%;
+            background-image: url('data:image/webp;base64,UklGRsgFAABXRUJQVlA4WAoAAAAgAAAAYwEAswEASUNDUMgBAAAAAAHIAAAAAAQwAABtbnRyUkdCIFhZWiAH4AABAAEAAAAAAABhY3NwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQAA9tYAAQAAAADTLQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAlkZXNjAAAA8AAAACRyWFlaAAABFAAAABRnWFlaAAABKAAAABRiWFlaAAABPAAAABR3dHB0AAABUAAAABRyVFJDAAABZAAAAChnVFJDAAABZAAAAChiVFJDAAABZAAAAChjcHJ0AAABjAAAADxtbHVjAAAAAAAAAAEAAAAMZW5VUwAAAAgAAAAcAHMAUgBHAEJYWVogAAAAAAAAb6IAADj1AAADkFhZWiAAAAAAAABimQAAt4UAABjaWFlaIAAAAAAAACSgAAAPhAAAts9YWVogAAAAAAAA9tYAAQAAAADTLXBhcmEAAAAAAAQAAAACZmYAAPKnAAANWQAAE9AAAApbAAAAAAAAAABtbHVjAAAAAAAAAAEAAAAMZW5VUwAAACAAAAAcAEcAbwBvAGcAbABlACAASQBuAGMALgAgADIAMAAxADZWUDgg2gMAABBQAJ0BKmQBtAE+USSPRqOmIaEgkcnowAoJaW78Idj6yT5JuAdGSlVSntnjE7+3T4AGpcKTOi/REXCkzov0RFwpM6L9ERcKTOi/REXCkzov0RFwpM6L9ERcKTJGqQcZ7UHIWp0Y/ZxUHVr5e0NJ/1H0M/NlD/Xy/s4qDq18nRlEAbGfVQd9KDq18v7OIFWfL8GIfQ6tfL+zioOrWK870wQ4C36IM6L9ERcKTOhapWJ3rBOrskYccBFETIDabPyDl8v7OKWPRaGL4bsJdpZQoCmNk3mgRE8KR6FaQVJ30u81e+Z0lEtE6zBcftco0gbveNNe+FKDqvsmpkRW52wTfkTPIFT8RxvEzH5OalQLfnovrbjGT/3P5StpSPsUpiAQEfAX6H0+Ym+MdbDElTDW0LNYDn6UHTymisBSWuhY+sev5fVAdF8YhBCxRkEyynxj9iDxuLmGP1no3wkEafzFLoaNN0B4lERalUmOrXy/jPXvMqgmWOUwyU99KURS7/zvgfuTVbvKS181VnFQa9ARuG5PJkWEXBs3bA+PZUbBNVoy3dwia+X8nlVPEWiF5BmC0EFJG/Vsv3SR+hIieDlriXPyDq1lUtXo5RVlaaQ3QtlVniIuDD6pwWlO7IFUKSWRIoSg4emkkCeKTOi+xH1P9dZjueX9mtSwmLRR+P4x+zWKx8xnMlBtqZfSf2mQvb3oGNGPMX4x+zWxmCMPyBDhH2k0uqmf5ksGrJ6X0/8k9GP2cVBtFvXoMIuLI7ISDK9aUwzPgrimg35eMKipOuIvxj9nFIiM9gyIR7h20nQWNy+LMqEiLhSZ0X6Ikc7V/6UHVr5f2cVB1a+X9nFQdWvl/ZxUHVr5f2cU/gAA/vowAAAK1szihWes9mpExwehWxDjni4hzBtBeNdTMb/NVHsPP4a/gZzd65IehdsTGaL5BfKM8lT7/NnKbqmVo3I/yU17beotFhya/aBq+ARGkjCggdVD83VxyJEYOXs1o4i0I8fHgiu4IQnRazH2Ur97EchxsaPjNMsLkLI7kKBjH4nI9qlGB/C+mxwEKeoehg5P4ImbbLUS8r4MYyxwGVU0UNgE7Z7b5UNPE2ONAlnmUqSdGdoMeo9okbfs8n3MpQ3/8MV5qeeQVA/ZeX0TCLb2mJEYTZpS407mF0NXesKDM5+IT9GEtahZOCSFN11g+0/K1mm9BeLViHYwnYoNhS1pIT0DtSU7kQCfk3TX0bHcXCNoFc4ZQNCEONGXY+3Usr+UjD0BOeappl3AkD833HLsoClaCUfmxvGbCbdbdFgJK4kJbOgxmii5OAAAAAAA');
+            background-repeat: no-repeat;
+            background-position: center;
+            background-size: contain;
+            opacity: 0.03;
+            z-index: 0;
+            pointer-events: none;
+        }
+        
+        nav, section, footer {
+            position: relative;
+            z-index: 1;
+        }
+
+        /* HERO SECTION */
+        .page-hero {
+            position: relative;
+            min-height: 60vh;
+            display: flex;
+            align-items: center;
+            padding-top: 100px;
+            overflow: hidden;
+        }
+
+        .page-hero .hero-background {
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+        }
+
+        .page-hero .hero-background::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: url('images/logo.jpeg') center center / cover no-repeat;
+            filter: brightness(0.4);
+        }
+
+        .page-hero .hero-overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: 
+                linear-gradient(135deg, 
+                    rgba(100, 194, 194, 0.85) 0%,
+                    rgba(46, 125, 125, 0.8) 30%,
+                    rgba(26, 77, 77, 0.85) 70%,
+                    rgba(10, 46, 61, 0.9) 100%);
+        }
+
+        .page-hero .container {
+            position: relative;
+            z-index: 1;
+            text-align: center;
+        }
+
+        .page-hero .hero-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            background: rgba(255, 140, 0, 0.2);
+            border: 1px solid rgba(255, 140, 0, 0.5);
+            padding: 0.5rem 1.2rem;
+            border-radius: 50px;
+            margin-bottom: 1.5rem;
+            backdrop-filter: blur(10px);
+        }
+
+        .page-hero .hero-badge i {
+            color: #FF8C00;
+            font-size: 0.9rem;
+        }
+
+        .page-hero .hero-badge span {
+            color: white;
+            font-size: 0.85rem;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .page-hero .page-title {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .page-hero .title-highlight {
+            font-size: 3.2rem;
+            font-weight: 800;
+            background: linear-gradient(135deg, #FF8C00 0%, #FFB347 50%, #64C2C2 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            letter-spacing: -2px;
+            line-height: 1.1;
+        }
+
+        .page-hero .page-subtitle {
+            font-size: 1.15rem;
+            color: rgba(255, 255, 255, 0.9);
+            margin-top: 1.5rem;
+            line-height: 1.9;
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        /* ABOUT INTRO - REDESIGN */
+        .about-intro {
+            padding: 6rem 0;
+            background: white;
+        }
+
+        .about-intro-wrapper {
+            display: grid;
+            grid-template-columns: 1.2fr 1fr;
+            gap: 4rem;
+            align-items: center;
+        }
+
+        .about-text-content h2 {
+            font-size: 2.5rem;
+            font-weight: 800;
+            color: #1A4D4D;
+            margin-bottom: 1rem;
+            line-height: 1.2;
+        }
+
+        .about-text-content .section-subtitle {
+            display: inline-block;
+            background: linear-gradient(135deg, #FF6B00, #FF8C00);
+            color: white;
+            padding: 0.4rem 1.2rem;
+            border-radius: 20px;
+            font-size: 0.85rem;
+            font-weight: 700;
+            letter-spacing: 1px;
+            margin-bottom: 1.5rem;
+        }
+
+        .about-text-content p {
+            font-size: 1.1rem;
+            line-height: 1.9;
+            color: #555;
+            margin-bottom: 1.5rem;
+        }
+
+        .about-image-wrapper {
+            position: relative;
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.15);
+        }
+
+        .about-image-wrapper img {
+            width: 100%;
+            height: 500px;
+            object-fit: cover;
+            display: block;
+            transition: transform 0.6s ease;
+        }
+
+        .about-image-wrapper:hover img {
+            transform: scale(1.08);
+        }
+
+        /* VISION BOX */
+        .vision-box {
+            background: linear-gradient(135deg, #1A4D4D 0%, #2E7D7D 100%);
+            padding: 2.5rem;
+            border-radius: 16px;
+            margin-top: 2rem;
+            box-shadow: 0 10px 30px rgba(26, 77, 77, 0.2);
+        }
+
+        .vision-box h3 {
+            color: white;
+            font-size: 1.5rem;
+            font-weight: 700;
+            margin-bottom: 1rem;
+            display: flex;
+            align-items: center;
+            gap: 0.8rem;
+        }
+
+        .vision-box h3 i {
+            color: #FFB347;
+            font-size: 1.8rem;
+        }
+
+        .vision-box p {
+            color: rgba(255, 255, 255, 0.95);
+            font-size: 1.1rem;
+            line-height: 1.8;
+            margin: 0;
+        }
+
+        /* STATS SECTION - NEW */
+        .stats-section {
+            padding: 5rem 0;
+            background: linear-gradient(135deg, #F8FCFF 0%, #E8F5F3 100%);
+        }
+
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 2.5rem;
+            margin-top: 3rem;
+        }
+
+        .stat-card {
+            text-align: center;
+            background: white;
+            padding: 2.5rem 1.5rem;
+            border-radius: 16px;
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+            transition: all 0.3s ease;
+        }
+
+        .stat-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 15px 40px rgba(255, 107, 0, 0.15);
+        }
+
+        .stat-icon {
+            width: 70px;
+            height: 70px;
+            background: linear-gradient(135deg, #FF6B00, #FF8C00);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 1.5rem;
+            box-shadow: 0 8px 20px rgba(255, 107, 0, 0.3);
+        }
+
+        .stat-icon i {
+            color: white;
+            font-size: 2rem;
+        }
+
+        .stat-number {
+            font-size: 2.8rem;
+            font-weight: 800;
+            color: #1A4D4D;
+            margin-bottom: 0.5rem;
+        }
+
+        .stat-label {
+            font-size: 1rem;
+            color: #666;
+            font-weight: 500;
+        }
+
+        /* MISSION SECTION - IMPROVED */
+        .mission-section {
+            padding: 6rem 0;
+            background: white;
+        }
+
+        .section-header {
+            text-align: center;
+            margin-bottom: 4rem;
+        }
+
+        .section-subtitle {
+            display: inline-block;
+            background: linear-gradient(135deg, #FF6B00, #FF8C00);
+            color: white;
+            padding: 0.4rem 1.2rem;
+            border-radius: 20px;
+            font-size: 0.85rem;
+            font-weight: 700;
+            letter-spacing: 1px;
+            margin-bottom: 1rem;
+        }
+
+        .section-title {
+            font-size: 2.5rem;
+            font-weight: 800;
+            color: #1A4D4D;
+            margin-bottom: 1rem;
+        }
+
+        .mission-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 2.5rem;
+        }
+
+        .mission-card {
+            background: white;
+            padding: 2.5rem;
+            border-radius: 18px;
+            text-align: center;
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+            transition: all 0.4s ease;
+            border: 2px solid transparent;
+        }
+
+        .mission-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 50px rgba(255, 107, 0, 0.2);
+            border-color: #FF8C00;
+        }
+
+        .mission-icon {
+            width: 80px;
+            height: 80px;
+            background: linear-gradient(135deg, #FF6B00, #FF8C00);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 1.5rem;
+            box-shadow: 0 10px 25px rgba(255, 107, 0, 0.3);
+            transition: all 0.3s ease;
+        }
+
+        .mission-card:hover .mission-icon {
+            transform: scale(1.1) rotate(5deg);
+        }
+
+        .mission-icon i {
+            color: white;
+            font-size: 2.2rem;
+        }
+
+        .mission-card h3 {
+            font-size: 1.4rem;
+            font-weight: 700;
+            color: #1A4D4D;
+            margin-bottom: 1rem;
+        }
+
+        .mission-card p {
+            font-size: 1rem;
+            color: #666;
+            line-height: 1.7;
+        }
+
+        .mission-image {
+            width: 100%;
+            height: 180px;
+            border-radius: 12px;
+            overflow: hidden;
+            margin-top: 1.5rem;
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+        }
+
+        .mission-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.5s ease;
+        }
+
+        .mission-card:hover .mission-image img {
+            transform: scale(1.1);
+        }
+
+        /* LOCATION SECTION */
+        .location-section {
+            padding: 6rem 0;
+            background: linear-gradient(135deg, #F8FCFF 0%, #E8F5F3 100%);
+        }
+
+        .countries-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+
+        .country-card {
+            background: white;
+            padding: 2rem 1.5rem;
+            border-radius: 16px;
+            text-align: center;
+            box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
+            transition: all 0.3s ease;
+        }
+
+        .country-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 12px 35px rgba(0, 0, 0, 0.15);
+        }
+
+        .flag-icon {
+            font-size: 50px;
+            display: inline-block;
+            margin-bottom: 1rem;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 
+                0 6px 15px rgba(0, 0, 0, 0.15),
+                inset 0 0 0 1px rgba(255, 255, 255, 0.3);
+            transition: all 0.3s ease;
+        }
+
+        .country-card:hover .flag-icon {
+            transform: scale(1.1);
+            box-shadow: 
+                0 12px 25px rgba(0, 0, 0, 0.25),
+                inset 0 0 0 1px rgba(255, 255, 255, 0.4);
+        }
+
+        .country-card h3 {
+            font-size: 1.2rem;
+            font-weight: 700;
+            color: #1A4D4D;
+            margin-bottom: 0.5rem;
+        }
+
+        .country-card p {
+            font-size: 0.9rem;
+            color: #666;
+        }
+
+        /* QUALITY SECTION - Identique à certifications */
+        .quality-section {
+            background: linear-gradient(135deg, #FF6B00 0%, #FF8C00 30%, #1A4D4D 100%);
+            padding: 5rem 0;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .quality-section::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: 
+                radial-gradient(circle at 20% 50%, rgba(255, 140, 0, 0.3) 0%, transparent 50%),
+                radial-gradient(circle at 80% 50%, rgba(100, 194, 194, 0.2) 0%, transparent 50%);
+        }
+
+        .quality-section .container {
+            position: relative;
+            z-index: 1;
+        }
+
+        .quality-content {
+            text-align: center;
+            color: white;
+        }
+
+        .quality-content h2 {
+            font-size: 2.5rem;
+            font-weight: 700;
+            margin-bottom: 1.5rem;
+            color: white;
+        }
+
+        .quality-content h2 i {
+            color: #FFB347;
+            margin-right: 1rem;
+        }
+
+        .quality-content p {
+            font-size: 1.2rem;
+            margin-bottom: 2.5rem;
+            color: rgba(255, 255, 255, 0.9);
+        }
+
+        .cert-badges {
+            display: flex;
+            gap: 1.5rem;
+            justify-content: center;
+            flex-wrap: wrap;
+            margin-bottom: 3rem;
+        }
+
+        .cert-badge {
+            background: rgba(255, 255, 255, 0.15);
+            backdrop-filter: blur(10px);
+            border: 2px solid rgba(255, 255, 255, 0.3);
+            padding: 1rem 2rem;
+            border-radius: 50px;
+            font-weight: 700;
+            font-size: 1.1rem;
+            color: white;
+            transition: all 0.3s ease;
+        }
+
+        .cert-badge:hover {
+            background: rgba(255, 255, 255, 0.25);
+            transform: translateY(-4px);
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+        }
+
+        .quality-content .btn-primary {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.8rem;
+            background: white;
+            color: #FF6B00;
+            padding: 1.1rem 2.5rem;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 700;
+            font-size: 1rem;
+            transition: all 0.3s ease;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+        }
+
+        .quality-content .btn-primary:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 15px 40px rgba(0, 0, 0, 0.3);
+        }
+
+        @media (max-width: 768px) {
+            .page-hero .title-highlight {
+                font-size: 2.2rem;
+            }
+
+            .about-intro-wrapper {
+                grid-template-columns: 1fr;
+                gap: 3rem;
+            }
+
+            .about-image-wrapper img {
+                height: 350px;
+            }
+
+            .stats-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .mission-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .countries-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+    </style>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/flag-icons/css/flag-icons.min.css">
+</head>
+<body>
+    <!-- NAVIGATION -->
+    <nav class="navbar" id="navbar">
+        <div class="container nav-container">
+            <div class="nav-logo">
+                <a href="index.html">
+                     <img src="images/Logo2.jpg" alt="Optima Trade" class="logo-img">
+                </a>
+            </div>
+            <div class="nav-right">
+                <div class="language-selector">
+                    <button class="lang-btn active" onclick="changeLanguage('fr')" data-lang="fr">FR</button>
+                    <button class="lang-btn" onclick="changeLanguage('en')" data-lang="en">EN</button>
+                    <button class="lang-btn" onclick="changeLanguage('es')" data-lang="es">ES</button>
+                </div>
+                <button class="nav-toggle" id="navToggle">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html" class="nav-link" data-translate="nav-home">Accueil</a></li>
+                <li><a href="about.html" class="nav-link active" data-translate="nav-about">À Propos</a></li>
+                <li><a href="products.html" class="nav-link" data-translate="nav-products">Produits</a></li>
+                <li><a href="services.html" class="nav-link" data-translate="nav-services">Services</a></li>
+                <li><a href="certifications.html" class="nav-link" data-translate="nav-certifications">Certifications</a></li>
+                <li><a href="contact.html" class="nav-link" data-translate="nav-contact">Contact</a></li>
+                <li><a href="contact.html" class="btn-nav" data-translate="btn-quote">Demander un Devis</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- PAGE HERO -->
+    <section class="page-hero">
+        <div class="hero-background"><div class="hero-overlay"></div></div>
+        <div class="container">
+            <div class="hero-badge">
+                <i class="fas fa-building"></i>
+                <span data-translate="about-page-title1">Notre Entreprise</span>
+            </div>
+            <h1 class="page-title">
+                <span class="title-highlight" data-translate="about-page-title">À Propos d'Optima Trade</span>
+            </h1>
+            <p class="page-subtitle" data-translate="about-page-subtitle">Leader en approvisionnement industriel en Afrique</p>
+        </div>
+    </section>
+
+    <!-- ABOUT INTRO - REDESIGNED -->
+    <section class="about-intro">
+        <div class="container">
+            <div class="about-intro-wrapper">
+                <div class="about-text-content">
+                    <span class="section-subtitle" data-translate="about-subtitle">Qui Sommes-Nous ?</span>
+                    <h2 data-translate="about-who-title">Votre Partenaire de Confiance en Commerce International</h2>
+                    <p data-translate="about-intro-1">Optima Trade est une entreprise spécialisée dans le commerce international, l'approvisionnement global et la distribution de matières premières et produits industriels.</p>
+                    <p data-translate="about-intro-2">Nous accompagnons les entreprises dans leurs besoins d'importation et d'exportation grâce à une expertise reconnue en sourcing, logistique internationale et gestion de la chaîne d'approvisionnement.</p>
+                    
+                    <div class="vision-box">
+                        <h3><i class="fas fa-eye"></i> <span data-translate="about-vision-title">Notre Vision</span></h3>
+                        <p data-translate="about-vision-text">Être le leader en approvisionnement industriel sur le marché africain en offrant des solutions innovantes, fiables et durables à nos partenaires.</p>
+                    </div>
+                </div>
+                <div class="about-image-wrapper">
+                    <img src="https://images.unsplash.com/photo-1664575602276-acd073f104c1?w=800&h=1000&fit=crop" alt="Équipe professionnelle Optima Trade">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- STATS SECTION - NEW -->
+    <section class="stats-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle">Nos Chiffres</span>
+                <h2 class="section-title">Une Expertise Reconnue</h2>
+            </div>
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <div class="stat-icon">
+                        <i class="fas fa-globe-africa"></i>
+                    </div>
+                    <div class="stat-number">10+</div>
+                    <div class="stat-label">Pays Couverts</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon">
+                        <i class="fas fa-handshake"></i>
+                    </div>
+                    <div class="stat-number">200+</div>
+                    <div class="stat-label">Clients Satisfaits</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon">
+                        <i class="fas fa-box"></i>
+                    </div>
+                    <div class="stat-number">500+</div>
+                    <div class="stat-label">Produits Distribués</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon">
+                        <i class="fas fa-award"></i>
+                    </div>
+                    <div class="stat-number">5+</div>
+                    <div class="stat-label">Certifications</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- MISSION SECTION -->
+    <section class="mission-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle" data-translate="mission-subtitle">Notre Mission</span>
+                <h2 class="section-title" data-translate="mission-title">Simplifier Votre Chaîne d'Approvisionnement</h2>
+            </div>
+            <div class="mission-grid">
+                <div class="mission-card">
+                    <div class="mission-icon"><i class="fas fa-certificate"></i></div>
+                    <h3>Produits Conformes</h3>
+                    <p>Tous nos produits respectent les normes internationales ISO, HACCP et FDA pour garantir la qualité.</p>
+                    <div class="mission-image">
+                        <img src="https://images.unsplash.com/photo-1581092160562-40aa08e78837?w=600&h=400&fit=crop" alt="Contrôle qualité">
+                    </div>
+                </div>
+
+                <div class="mission-card">
+                    <div class="mission-icon"><i class="fas fa-dollar-sign"></i></div>
+                    <h3>Prix Compétitifs</h3>
+                    <p>Grâce à nos partenariats stratégiques, nous garantissons des tarifs stables et avantageux.</p>
+                    <div class="mission-image">
+                        <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=600&h=400&fit=crop" alt="Analyse financière">
+                    </div>
+                </div>
+
+                <div class="mission-card">
+                    <div class="mission-icon"><i class="fas fa-truck"></i></div>
+                    <h3>Livraison Fiable</h3>
+                    <p>Logistique optimisée et approvisionnement continu pour ne jamais interrompre votre production.</p>
+                    <div class="mission-image">
+                        <img src="https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?w=600&h=400&fit=crop" alt="Logistique">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- LOCATION SECTION -->
+    <section class="location-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle" data-translate="location-subtitle">Notre Présence</span>
+                <h2 class="section-title" data-translate="location-title">Basés à Douala, Actifs en Afrique et au-delà</h2>
+                <p class="section-description" data-translate="location-description">Depuis notre siège à Douala, nous servons des clients dans toute l'Afrique de l'Ouest, le Maghreb et nos partenaires internationaux.</p>
+            </div>
+            <div class="countries-grid">
+                <div class="country-card">
+                    <span class="flag-icon fi fi-cm"></span>
+                    <h3 data-translate="country-cameroon">Cameroun</h3>
+                    <p data-translate="country-cameroon-desc">Siège social - Douala</p>
+                </div>
+                <div class="country-card">
+                    <span class="flag-icon fi fi-ci"></span>
+                    <h3 data-translate="country-ivory">Côte d'Ivoire</h3>
+                    <p data-translate="country-active">Clients actifs</p>
+                </div>
+                <div class="country-card">
+                    <span class="flag-icon fi fi-ml"></span>
+                    <h3 data-translate="country-mali">Mali</h3>
+                    <p data-translate="country-active">Clients actifs</p>
+                </div>
+                <div class="country-card">
+                    <span class="flag-icon fi fi-sn"></span>
+                    <h3 data-translate="country-senegal">Sénégal</h3>
+                    <p data-translate="country-active">Clients actifs</p>
+                </div>
+                <div class="country-card">
+                    <span class="flag-icon fi fi-cg"></span>
+                    <h3 data-translate="country-congo">Congo</h3>
+                    <p data-translate="country-active">Clients actifs</p>
+                </div>
+                <div class="country-card">
+                    <span class="flag-icon fi fi-cn"></span>
+                    <h3 data-translate="country-chine">Chine</h3>
+                    <p data-translate="country-active">Partenaires</p>
+                </div>
+                <div class="country-card">
+                    <span class="flag-icon fi fi-fr"></span>
+                    <h3 data-translate="country-france">France</h3>
+                    <p data-translate="country-active">Partenaires</p>
+                </div>
+                <div class="country-card">
+                    <span class="flag-icon fi fi-in"></span>
+                    <h3 data-translate="country-inde">Inde</h3>
+                    <p data-translate="country-active">Partenaires</p>
+                </div>
+                <div class="country-card">
+                    <span class="flag-icon fi fi-tr"></span>
+                    <h3 data-translate="country-turquie">Turquie</h3>
+                    <p data-translate="country-active">Partenaires</p>
+                </div>
+                <div class="country-card">
+                    <span class="flag-icon fi fi-td"></span>
+                    <h3 data-translate="country-tchad">Tchad</h3>
+                    <p data-translate="country-active">Clients actifs</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- QUALITY SECTION - Style certifications -->
+    <section class="quality-section">
+        <div class="container">
+            <div class="quality-content">
+                <h2><i class="fas fa-shield-alt"></i> <span data-translate="quality-title">Qualité et Traçabilité Garanties</span></h2>
+                <p data-translate="quality-text">Tous nos produits proviennent de fournisseurs certifiés et sont conformes aux normes internationales les plus strictes.</p>
+                <div class="cert-badges">
+                    <span class="cert-badge">ISO 9001</span>
+                    <span class="cert-badge">HACCP</span>
+                    <span class="cert-badge">FDA</span>
+                    <span class="cert-badge">CE</span>
+                    <span class="cert-badge">BIO</span>
+                </div>
+                <a href="products.html" class="btn btn-primary" data-translate="quality-btn">Découvrir Nos Produits <i class="fas fa-arrow-right"></i></a>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-col">
+                    <img src="images/Logo2.jpg" alt="Optima Trade" class="footer-logo">
+                    <p class="footer-description" data-translate="footer-description">Votre partenaire de confiance en approvisionnement industriel. Improve your business with Optima Trade.</p>
+                    <div class="social-links">
+                        <a href="#" class="social-link" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                        <a href="#" class="social-link" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="social-link" aria-label="Facebook"><i class="fab fa-facebook"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4 class="footer-title" data-translate="footer-nav-title">Navigation</h4>
+                    <ul class="footer-links">
+                        <li><a href="index.html" data-translate="nav-home">Accueil</a></li>
+                        <li><a href="about.html" data-translate="nav-about">À Propos</a></li>
+                        <li><a href="products.html" data-translate="nav-products">Produits</a></li>
+                        <li><a href="services.html" data-translate="nav-services">Services</a></li>
+                        <li><a href="certifications.html" data-translate="nav-certifications">Certifications</a></li>
+                        <li><a href="contact.html" data-translate="nav-contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4 class="footer-title" data-translate="footer-presence-title">Notre Présence</h4>
+                    <ul class="footer-links">
+                        <li>🇨🇲 <span data-translate="country-cameroon">Cameroun</span></li>
+                        <li>🇨🇮 <span data-translate="country-ivory">Côte d'Ivoire</span></li>
+                        <li>🇲🇱 <span data-translate="country-mali">Mali</span></li>
+                        <li>🇸🇳 <span data-translate="country-senegal">Sénégal</span></li>
+                        <li>🇨🇬 <span data-translate="country-congo">Congo</span></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4 class="footer-title" data-translate="footer-contact-title">Contact</h4>
+                    <ul class="footer-contact">
+                        <li><i class="fas fa-map-marker-alt"></i> Douala, Deido Grand Moulin face Quifeurou</li>
+                        <li><i class="fas fa-phone"></i> +237 656 353 555</li>
+                        <li><i class="fas fa-envelope"></i> contact@optimaexpertise.com</li>
+                        <li><i class="fas fa-clock"></i> <span data-translate="footer-hours">Lun-Ven: 8h00-17h00</span></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; <span id="currentYear">2025</span> Optima Trade. <span data-translate="footer-rights">Tous droits réservés</span>.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="JS/script2.js"></script>
+</body>
+</html>

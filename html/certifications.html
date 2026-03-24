@@ -1,0 +1,574 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Certifications et Qualité - Optima Trade</title>
+    <link rel="stylesheet" href="css/styles-updated.css">
+    <style>
+        /* Watermark background */
+        body {
+            position: relative;
+            background: linear-gradient(to bottom, #F8FCFF 0%, #EFF6FB 100%);
+        }
+        
+        body::before {
+            content: '';
+            position: fixed;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            width: 60%;
+            height: 60%;
+            background-image: url('data:image/webp;base64,UklGRsgFAABXRUJQVlA4WAoAAAAgAAAAYwEAswEASUNDUMgBAAAAAAHIAAAAAAQwAABtbnRyUkdCIFhZWiAH4AABAAEAAAAAAABhY3NwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQAA9tYAAQAAAADTLQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAlkZXNjAAAA8AAAACRyWFlaAAABFAAAABRnWFlaAAABKAAAABRiWFlaAAABPAAAABR3dHB0AAABUAAAABRyVFJDAAABZAAAAChnVFJDAAABZAAAAChiVFJDAAABZAAAAChjcHJ0AAABjAAAADxtbHVjAAAAAAAAAAEAAAAMZW5VUwAAAAgAAAAcAHMAUgBHAEJYWVogAAAAAAAAb6IAADj1AAADkFhZWiAAAAAAAABimQAAt4UAABjaWFlaIAAAAAAAACSgAAAPhAAAts9YWVogAAAAAAAA9tYAAQAAAADTLXBhcmEAAAAAAAQAAAACZmYAAPKnAAANWQAAE9AAAApbAAAAAAAAAABtbHVjAAAAAAAAAAEAAAAMZW5VUwAAACAAAAAcAEcAbwBvAGcAbABlACAASQBuAGMALgAgADIAMAAxADZWUDgg2gMAABBQAJ0BKmQBtAE+USSPRqOmIaEgkcnowAoJaW78Idj6yT5JuAdGSlVSntnjE7+3T4AGpcKTOi/REXCkzov0RFwpM6L9ERcKTOi/REXCkzov0RFwpM6L9ERcKTJGqQcZ7UHIWp0Y/ZxUHVr5e0NJ/1H0M/NlD/Xy/s4qDq18nRlEAbGfVQd9KDq18v7OIFWfL8GIfQ6tfL+zioOrWK870wQ4C36IM6L9ERcKTOhapWJ3rBOrskYccBFETIDabPyDl8v7OKWPRaGL4bsJdpZQoCmNk3mgRE8KR6FaQVJ30u81e+Z0lEtE6zBcftco0gbveNNe+FKDqvsmpkRW52wTfkTPIFT8RxvEzH5OalQLfnovrbjGT/3P5StpSPsUpiAQEfAX6H0+Ym+MdbDElTDW0LNYDn6UHTymisBSWuhY+sev5fVAdF8YhBCxRkEyynxj9iDxuLmGP1no3wkEafzFLoaNN0B4lERalUmOrXy/jPXvMqgmWOUwyU99KURS7/zvgfuTVbvKS181VnFQa9ARuG5PJkWEXBs3bA+PZUbBNVoy3dwia+X8nlVPEWiF5BmC0EFJG/Vsv3SR+hIieDlriXPyDq1lUtXo5RVlaaQ3QtlVniIuDD6pwWlO7IFUKSWRIoSg4emkkCeKTOi+xH1P9dZjueX9mtSwmLRR+P4x+zWKx8xnMlBtqZfSf2mQvb3oGNGPMX4x+zWxmCMPyBDhH2k0uqmf5ksGrJ6X0/8k9GP2cVBtFvXoMIuLI7ISDK9aUwzPgrimg35eMKipOuIvxj9nFIiM9gyIR7h20nQWNy+LMqEiLhSZ0X6Ikc7V/6UHVr5f2cVB1a+X9nFQdWvl/ZxUHVr5f2cU/gAA/vowAAAK1szihWes9mpExwehWxDjni4hzBtBeNdTMb/NVHsPP4a/gZzd65IehdsTGaL5BfKM8lT7/NnKbqmVo3I/yU17beotFhya/aBq+ARGkjCggdVD83VxyJEYOXs1o4i0I8fHgiu4IQnRazH2Ur97EchxsaPjNMsLkLI7kKBjH4nI9qlGB/C+mxwEKeoehg5P4ImbbLUS8r4MYyxwGVU0UNgE7Z7b5UNPE2ONAlnmUqSdGdoMeo9okbfs8n3MpQ3/8MV5qeeQVA/ZeX0TCLb2mJEYTZpS407mF0NXesKDM5+IT9GEtahZOCSFN11g+0/K1mm9BeLViHYwnYoNhS1pIT0DtSU7kQCfk3TX0bHcXCNoFc4ZQNCEONGXY+3Usr+UjD0BOeappl3AkD833HLsoClaCUfmxvGbCbdbdFgJK4kJbOgxmii5OAAAAAAA');
+            background-repeat: no-repeat;
+            background-position: center;
+            background-size: contain;
+            opacity: 0.03;
+            z-index: 0;
+            pointer-events: none;
+        }
+        
+        nav, section, footer {
+            position: relative;
+            z-index: 1;
+        }
+
+        /* HERO SECTION - Style identique aux autres pages */
+        .page-hero {
+            position: relative;
+            min-height: 60vh;
+            display: flex;
+            align-items: center;
+            padding-top: 100px;
+            overflow: hidden;
+        }
+
+        .page-hero .hero-background::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: url('images/logo.jpeg') center center / cover no-repeat;
+            filter: brightness(0.4);
+        }
+
+        .page-hero .hero-overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: 
+                linear-gradient(135deg, 
+                    rgba(100, 194, 194, 0.85) 0%,
+                    rgba(46, 125, 125, 0.8) 30%,
+                    rgba(26, 77, 77, 0.85) 70%,
+                    rgba(10, 46, 61, 0.9) 100%);
+        }
+
+        .page-hero .container {
+            position: relative;
+            z-index: 1;
+            text-align: center;
+        }
+
+        .page-hero .hero-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            background: rgba(255, 140, 0, 0.2);
+            border: 1px solid rgba(255, 140, 0, 0.5);
+            padding: 0.5rem 1.2rem;
+            border-radius: 50px;
+            margin-bottom: 1.5rem;
+            backdrop-filter: blur(10px);
+        }
+
+        .page-hero .hero-badge i {
+            color: #FF8C00;
+            font-size: 0.9rem;
+        }
+
+        .page-hero .hero-badge span {
+            color: white;
+            font-size: 0.85rem;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .page-hero .page-title {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .page-hero .title-main {
+            font-size: 2.2rem;
+            font-weight: 300;
+            color: white;
+            letter-spacing: -1px;
+            line-height: 1.2;
+        }
+
+        .page-hero .title-highlight {
+            font-size: 3.2rem;
+            font-weight: 800;
+            background: linear-gradient(135deg, #FF8C00 0%, #FFB347 50%, #64C2C2 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            letter-spacing: -2px;
+            line-height: 1.1;
+        }
+
+        .page-hero .page-subtitle {
+            font-size: 1.15rem;
+            color: rgba(255, 255, 255, 0.9);
+            margin-top: 1.5rem;
+            line-height: 1.9;
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        @media (max-width: 768px) {
+            .page-hero .title-main {
+                font-size: 1.6rem;
+            }
+            
+            .page-hero .title-highlight {
+                font-size: 2.2rem;
+            }
+
+            /* Navbar mobile responsive */
+            .nav-menu {
+                display: none;
+                flex-direction: column;
+                position: absolute;
+                top: 100%;
+                left: 0;
+                right: 0;
+                background: #0a2e3d;
+                padding: 1rem 0;
+                box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+                z-index: 999;
+            }
+
+            .nav-menu.active {
+                display: flex;
+            }
+
+            .nav-menu li {
+                width: 100%;
+                text-align: center;
+            }
+
+            .nav-menu .nav-link,
+            .nav-menu .btn-nav {
+                display: block;
+                padding: 0.9rem 1.5rem;
+                width: 100%;
+            }
+
+            .language-selector {
+                display: flex;
+                justify-content: center;
+                gap: 0.5rem;
+                padding: 0.5rem 0 0;
+            }
+
+            .nav-toggle {
+                display: flex;
+            }
+        }
+    </style>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <nav class="navbar" id="navbar">
+        <div class="container nav-container">
+            <div class="nav-logo">
+                <a href="index.html">
+                     <img src="images/Logo2.jpg" alt="Optima Trade" class="logo-img">
+                </a>
+            </div>
+            <div class="nav-right">
+                <div class="language-selector">
+                    <button class="lang-btn active" onclick="changeLanguage('fr')" data-lang="fr">FR</button>
+                    <button class="lang-btn" onclick="changeLanguage('en')" data-lang="en">EN</button>
+                    <button class="lang-btn" onclick="changeLanguage('es')" data-lang="es">ES</button>
+                </div>
+                <button class="nav-toggle" id="navToggle">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html" class="nav-link" data-translate="nav-home">Accueil</a></li>
+                <li><a href="about.html" class="nav-link" data-translate="nav-about">À Propos</a></li>
+                <li><a href="products.html" class="nav-link" data-translate="nav-products">Produits</a></li>
+                <li><a href="services.html" class="nav-link" data-translate="nav-services">Services</a></li>
+                <li><a href="certifications.html" class="nav-link active" data-translate="nav-certifications">Certifications</a></li>
+                <li><a href="contact.html" class="nav-link" data-translate="nav-contact">Contact</a></li>
+                <li><a href="contact.html" class="btn-nav" data-translate="btn-quote">Demander un Devis</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <section class="page-hero">
+        <div class="hero-background"><div class="hero-overlay"></div></div>
+        <div class="container">
+            <div class="hero-badge">
+                <i class="fas fa-certificate"></i>
+                <span data-translate="cert-hero-badge">Excellence & Conformité</span>
+            </div>
+            <h1 class="page-title">
+                <span class="title-highlight" data-translate="cert-hero-title1">Certifications et</span>
+                <span class="title-highlight" data-translate="cert-hero-title2">Marques de Qualité</span>
+            </h1>
+            <p class="page-subtitle" data-translate="cert-hero-subtitle">Tous nos produits respectent les normes de conformité et de qualité nationales et internationales</p>
+        </div>
+    </section>
+
+    <section class="certifications-intro">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle" data-translate="cert-intro-subtitle">Excellence et Conformité</span>
+                <h2 class="section-title" data-translate="cert-intro-title">Nos Certifications</h2>
+                <p class="section-description" data-translate="cert-intro-description">
+                    Tous nos produits respectent les normes de conformité et de qualité en vigueur et possèdent 
+                    les certifications appropriées. Nous garantissons la traçabilité complète et la qualité 
+                    supérieure de tous nos intrants agroalimentaires.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ISO 9001 -->
+    <section class="cert-detail-section">
+        <div class="container">
+            <div class="cert-detail-grid">
+                <div class="cert-detail-image">
+                    <div class="cert-badge-large">
+                        <i class="fas fa-certificate"></i>
+                        <h3>ISO 9001</h3>
+                    </div>
+                </div>
+                <div class="cert-detail-text">
+                    <h2 data-translate="iso9001-title">ISO 9001 - Management de la Qualité</h2>
+                    <p data-translate="iso9001-text">
+                        La certification ISO 9001 est la norme internationale de référence pour les systèmes 
+                        de management de la qualité. Cette certification démontre notre capacité à fournir 
+                        des produits et services conformes aux exigences des clients et aux réglementations.
+                    </p>
+                    <h3 data-translate="iso9001-subtitle">Ce que cela signifie pour vous :</h3>
+                    <ul class="cert-benefits">
+                        <li><i class="fas fa-check-circle"></i> <span data-translate="iso9001-li1">Processus de qualité rigoureux et documentés</span></li>
+                        <li><i class="fas fa-check-circle"></i> <span data-translate="iso9001-li2">Amélioration continue de nos services</span></li>
+                        <li><i class="fas fa-check-circle"></i> <span data-translate="iso9001-li3">Conformité garantie aux exigences clients</span></li>
+                        <li><i class="fas fa-check-circle"></i> <span data-translate="iso9001-li4">Traçabilité complète de nos produits</span></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ISO 14001 -->
+    <section class="cert-detail-section cert-detail-reverse">
+        <div class="container">
+            <div class="cert-detail-grid">
+                <div class="cert-detail-text">
+                    <h2 data-translate="iso14001-title">ISO 14001 - Management Environnemental</h2>
+                    <p data-translate="iso14001-text">
+                        L'ISO 14001 offre un cadre pour identifier, gérer et réduire l'impact environnemental 
+                        à travers une planification stratégique et des opérations responsables. Cette certification 
+                        témoigne de notre engagement envers le développement durable.
+                    </p>
+                    <h3 data-translate="iso14001-subtitle">Notre engagement environnemental :</h3>
+                    <ul class="cert-benefits">
+                        <li><i class="fas fa-check-circle"></i> <span data-translate="iso14001-li1">Réduction de notre empreinte carbone</span></li>
+                        <li><i class="fas fa-check-circle"></i> <span data-translate="iso14001-li2">Gestion responsable des ressources</span></li>
+                        <li><i class="fas fa-check-circle"></i> <span data-translate="iso14001-li3">Conformité aux obligations environnementales</span></li>
+                        <li><i class="fas fa-check-circle"></i> <span data-translate="iso14001-li4">Amélioration continue des pratiques écologiques</span></li>
+                    </ul>
+                </div>
+                <div class="cert-detail-image">
+                    <div class="cert-badge-large">
+                        <i class="fas fa-leaf"></i>
+                        <h3>ISO 14001</h3>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- HACCP -->
+    <section class="cert-detail-section">
+        <div class="container">
+            <div class="cert-detail-grid">
+                <div class="cert-detail-image">
+                    <div class="cert-badge-large">
+                        <i class="fas fa-shield-alt"></i>
+                        <h3>HACCP</h3>
+                    </div>
+                </div>
+                <div class="cert-detail-text">
+                    <h2 data-translate="haccp-title">HACCP - Sécurité Alimentaire</h2>
+                    <p data-translate="haccp-text">
+                        Le système HACCP (Hazard Analysis Critical Control Point) est une approche systématique 
+                        de la sécurité alimentaire. Cette certification garantit que nos processus identifient 
+                        et contrôlent tous les dangers potentiels pour la sécurité alimentaire.
+                    </p>
+                    <h3 data-translate="haccp-subtitle">Sécurité garantie :</h3>
+                    <ul class="cert-benefits">
+                        <li><i class="fas fa-check-circle"></i> <span data-translate="haccp-li1">Analyse des dangers à chaque étape</span></li>
+                        <li><i class="fas fa-check-circle"></i> <span data-translate="haccp-li2">Points de contrôle critiques identifiés</span></li>
+                        <li><i class="fas fa-check-circle"></i> <span data-translate="haccp-li3">Surveillance continue des processus</span></li>
+                        <li><i class="fas fa-check-circle"></i> <span data-translate="haccp-li4">Conformité aux normes alimentaires internationales</span></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FDA -->
+    <section class="cert-detail-section cert-detail-reverse">
+        <div class="container">
+            <div class="cert-detail-grid">
+                <div class="cert-detail-text">
+                    <h2 data-translate="fda-title">FDA - Conformité Américaine</h2>
+                    <p data-translate="fda-text">
+                        La conformité FDA (Food and Drug Administration) garantit que nos produits respectent 
+                        les normes strictes de l'agence américaine pour les aliments et médicaments. Cette 
+                        certification ouvre l'accès au marché américain et atteste de la plus haute qualité.
+                    </p>
+                    <h3 data-translate="fda-subtitle">Accès au marché américain :</h3>
+                    <ul class="cert-benefits">
+                        <li><i class="fas fa-check-circle"></i> <span data-translate="fda-li1">Conformité aux réglementations FDA</span></li>
+                        <li><i class="fas fa-check-circle"></i> <span data-translate="fda-li2">Contrôles qualité stricts</span></li>
+                        <li><i class="fas fa-check-circle"></i> <span data-translate="fda-li3">Documentation complète et traçable</span></li>
+                        <li><i class="fas fa-check-circle"></i> <span data-translate="fda-li4">Respect des bonnes pratiques de fabrication</span></li>
+                    </ul>
+                </div>
+                <div class="cert-detail-image">
+                    <div class="cert-badge-large">
+                        <i class="fas fa-flag-usa"></i>
+                        <h3>FDA</h3>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Bio/Organic -->
+    <section class="cert-detail-section">
+        <div class="container">
+            <div class="cert-detail-grid">
+                <div class="cert-detail-image">
+                    <div class="cert-badge-large">
+                        <i class="fas fa-seedling"></i>
+                        <h3>Bio/Organic</h3>
+                    </div>
+                </div>
+                <div class="cert-detail-text">
+                    <h2 data-translate="bio-title">Certifications Biologiques</h2>
+                    <p data-translate="bio-text">
+                        Nos produits biologiques sont certifiés conformes aux normes européennes et internationales 
+                        de l'agriculture biologique. Sans OGM, sans pesticides de synthèse, nos produits bio 
+                        garantissent une qualité naturelle optimale.
+                    </p>
+                    <h3 data-translate="bio-subtitle">Agriculture biologique certifiée :</h3>
+                    <ul class="cert-benefits">
+                        <li><i class="fas fa-check-circle"></i> <span data-translate="bio-li1">Sans OGM (Organismes Génétiquement Modifiés)</span></li>
+                        <li><i class="fas fa-check-circle"></i> <span data-translate="bio-li2">Sans pesticides ni engrais de synthèse</span></li>
+                        <li><i class="fas fa-check-circle"></i> <span data-translate="bio-li3">Traçabilité biologique complète</span></li>
+                        <li><i class="fas fa-check-circle"></i> <span data-translate="bio-li4">Respect de la biodiversité</span></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Kosher & Halal -->
+    <section class="cert-detail-section cert-detail-reverse">
+        <div class="container">
+            <div class="cert-detail-grid">
+                <div class="cert-detail-text">
+                    <h2 data-translate="kosher-title">Certifications Kosher et Halal</h2>
+                    <p data-translate="kosher-text">
+                        Optima Trade peut fournir des certifications Kosher et Halal pour répondre aux exigences 
+                        religieuses spécifiques. Ces certifications garantissent la conformité aux lois alimentaires 
+                        juives et musulmanes respectivement.
+                    </p>
+                    <h3 data-translate="kosher-subtitle">Respect des pratiques religieuses :</h3>
+                    <ul class="cert-benefits">
+                        <li><i class="fas fa-check-circle"></i> <span data-translate="kosher-li1">Certification Kosher disponible</span></li>
+                        <li><i class="fas fa-check-circle"></i> <span data-translate="kosher-li2">Certification Halal disponible</span></li>
+                        <li><i class="fas fa-check-circle"></i> <span data-translate="kosher-li3">Processus de fabrication conformes</span></li>
+                        <li><i class="fas fa-check-circle"></i> <span data-translate="kosher-li4">Ingrédients approuvés et traçables</span></li>
+                    </ul>
+                </div>
+                <div class="cert-detail-image">
+                    <div class="cert-badge-large">
+                        <i class="fas fa-star-and-crescent"></i>
+                        <h3>Kosher & Halal</h3>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- All Certifications Grid -->
+    <section class="all-certs-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle" data-translate="all-certs-subtitle">Vue d'ensemble</span>
+                <h2 class="section-title" data-translate="all-certs-title">Toutes Nos Certifications</h2>
+            </div>
+            <div class="all-certs-grid">
+                <div class="cert-small-card">
+                    <i class="fas fa-certificate"></i>
+                    <h4>ISO 9001</h4>
+                    <p data-translate="cert-small-quality">Qualité</p>
+                </div>
+                <div class="cert-small-card">
+                    <i class="fas fa-leaf"></i>
+                    <h4>ISO 14001</h4>
+                    <p data-translate="cert-small-env">Environnement</p>
+                </div>
+                <div class="cert-small-card">
+                    <i class="fas fa-shield-alt"></i>
+                    <h4>HACCP</h4>
+                    <p data-translate="cert-small-food">Sécurité Alimentaire</p>
+                </div>
+                <div class="cert-small-card">
+                    <i class="fas fa-flag-usa"></i>
+                    <h4>FDA</h4>
+                    <p data-translate="cert-small-usa">USA</p>
+                </div>
+                <div class="cert-small-card">
+                    <i class="fas fa-seedling"></i>
+                    <h4>Bio/Organic</h4>
+                    <p data-translate="cert-small-bio">Agriculture Bio</p>
+                </div>
+                <div class="cert-small-card">
+                    <i class="fas fa-star-and-crescent"></i>
+                    <h4>Kosher/Halal</h4>
+                    <p data-translate="cert-small-religion">Religieux</p>
+                </div>
+                <div class="cert-small-card">
+                    <i class="fas fa-check-double"></i>
+                    <h4>GMP</h4>
+                    <p data-translate="cert-small-gmp">Bonnes Pratiques</p>
+                </div>
+                <div class="cert-small-card">
+                    <i class="fas fa-flask"></i>
+                    <h4>CE</h4>
+                    <p data-translate="cert-small-europe">Europe</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Traçabilité -->
+    <section class="traceability-section">
+        <div class="container">
+            <div class="traceability-content">
+                <div class="traceability-icon">
+                    <i class="fas fa-route"></i>
+                </div>
+                <h2 data-translate="trace-title">Traçabilité Complète Garantie</h2>
+                <p data-translate="trace-text">
+                    Tous nos produits proviennent de fournisseurs certifiés, avec traçabilité complète 
+                    et fiches techniques disponibles sur demande. Nous assurons une transparence totale 
+                    de la source à la livraison.
+                </p>
+                <div class="trace-features">
+                    <div class="trace-feature">
+                        <i class="fas fa-clipboard-check"></i>
+                        <span data-translate="trace-feature1">Fiches techniques disponibles</span>
+                    </div>
+                    <div class="trace-feature">
+                        <i class="fas fa-truck"></i>
+                        <span data-translate="trace-feature2">Suivi complet de livraison</span>
+                    </div>
+                    <div class="trace-feature">
+                        <i class="fas fa-file-contract"></i>
+                        <span data-translate="trace-feature3">Documents de conformité</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="container">
+            <div class="cta-content">
+                <h2 data-translate="cta-cert-title">Besoin d'une Certification Spécifique ?</h2>
+                <p data-translate="cta-cert-text">Contactez-nous pour discuter de vos besoins en matière de certification et de conformité</p>
+                <div class="cta-buttons">
+                    <a href="contact.html" class="btn btn-primary" data-translate="btn-cta-contact">Nous Contacter</a>
+                    <a href="products.html" class="btn btn-secondary" data-translate="btn-cta-products">Voir les Produits</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-col">
+                    <img src="images/Logo2.jpg" alt="Optima Trade" class="footer-logo">
+                    <p class="footer-description" data-translate="footer-description">Votre partenaire de confiance en approvisionnement industriel. Improve your business with Optima Trade.</p>
+                    <div class="social-links">
+                        <a href="#" class="social-link" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                        <a href="#" class="social-link" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="social-link" aria-label="Facebook"><i class="fab fa-facebook"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4 class="footer-title" data-translate="footer-nav-title">Navigation</h4>
+                    <ul class="footer-links">
+                        <li><a href="index.html" data-translate="nav-home">Accueil</a></li>
+                        <li><a href="about.html" data-translate="nav-about">À Propos</a></li>
+                        <li><a href="products.html" data-translate="nav-products">Produits</a></li>
+                        <li><a href="services.html" data-translate="nav-services">Services</a></li>
+                        <li><a href="certifications.html" data-translate="nav-certifications">Certifications</a></li>
+                        <li><a href="contact.html" data-translate="nav-contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4 class="footer-title" data-translate="footer-presence-title">Notre Présence</h4>
+                    <ul class="footer-links">
+                        <li>🇨🇲 <span data-translate="country-cameroon">Cameroun</span></li>
+                        <li>🇨🇮 <span data-translate="country-ivory">Côte d'Ivoire</span></li>
+                        <li>🇲🇱 <span data-translate="country-mali">Mali</span></li>
+                        <li>🇸🇳 <span data-translate="country-senegal">Sénégal</span></li>
+                        <li>🇨🇬 <span data-translate="country-congo">Congo</span></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4 class="footer-title" data-translate="footer-contact-title">Contact</h4>
+                    <ul class="footer-contact">
+                        <li><i class="fas fa-map-marker-alt"></i> Douala, Deido Grand Moulin face Quifeurou</li>
+                        <li><i class="fas fa-phone"></i> +237 656 353 555</li>
+                        <li><i class="fas fa-envelope"></i> contact@optimatrade.com</li>
+                        <li><i class="fas fa-clock"></i> <span data-translate="footer-hours">Lun-Ven: 8h00-17h00</span></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; <span id="currentYear">2025</span> Optima Trade. <span data-translate="footer-rights">Tous droits réservés</span></p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="JS/scriptCT.js"></script>
+</body>
+</html>

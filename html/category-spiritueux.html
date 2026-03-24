@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Spiritueux en vrac - Whisky, Cognac, Rhum, Gin et plus">
+    <title>Spiritueux - Optima Trade</title>
+    <link rel="stylesheet" href="styles-updated.css">
+    <style>
+        body::before {
+            content: '';
+            position: fixed;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            width: 60%;
+            height: 60%;
+            background-image: url('data:image/webp;base64,UklGRsgFAABXRUJQVlA4WAoAAAAgAAAAYwEAswEASUNDUMgBAAAAAAHIAAAAAAQwAABtbnRyUkdCIFhZWiAH4AABAAEAAAAAAABhY3NwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQAA9tYAAQAAAADTLQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAlkZXNjAAAA8AAAACRyWFlaAAABFAAAABRnWFlaAAABKAAAABRiWFlaAAABPAAAABR3dHB0AAABUAAAABRyVFJDAAABZAAAAChnVFJDAAABZAAAAChiVFJDAAABZAAAAChjcHJ0AAABjAAAADxtbHVjAAAAAAAAAAEAAAAMZW5VUwAAAAgAAAAcAHMAUgBHAEJYWVogAAAAAAAAb6IAADj1AAADkFhZWiAAAAAAAABimQAAt4UAABjaWFlaIAAAAAAAACSgAAAPhAAAts9YWVogAAAAAAAA9tYAAQAAAADTLXBhcmEAAAAAAAQAAAACZmYAAPKnAAANWQAAE9AAAApbAAAAAAAAAABtbHVjAAAAAAAAAAEAAAAMZW5VUwAAACAAAAAcAEcAbwBvAGcAbABlACAASQBuAGMALgAgADIAMAAxADZWUDgg2gMAABBQAJ0BKmQBtAE+USSPRqOmIaEgkcnowAoJaW78Idj6yT5JuAdGSlVSntnjE7+3T4AGpcKTOi/REXCkzov0RFwpM6L9ERcKTOi/REXCkzov0RFwpM6L9ERcKTJGqQcZ7UHIWp0Y/ZxUHVr5e0NJ/1H0M/NlD/Xy/s4qDq18nRlEAbGfVQd9KDq18v7OIFWfL8GIfQ6tfL+zioOrWK870wQ4C36IM6L9ERcKTOhapWJ3rBOrskYccBFETIDabPyDl8v7OKWPRaGL4bsJdpZQoCmNk3mgRE8KR6FaQVJ30u81e+Z0lEtE6zBcftco0gbveNNe+FKDqvsmpkRW52wTfkTPIFT8RxvEzH5OalQLfnovrbjGT/3P5StpSPsUpiAQEfAX6H0+Ym+MdbDElTDW0LNYDn6UHTymisBSWuhY+sev5fVAdF8YhBCxRkEyynxj9iDxuLmGP1no3wkEafzFLoaNN0B4lERalUmOrXy/jPXvMqgmWOUwyU99KURS7/zvgfuTVbvKS181VnFQa9ARuG5PJkWEXBs3bA+PZUbBNVoy3dwia+X8nlVPEWiF5BmC0EFJG/Vsv3SR+hIieDlriXPyDq1lUtXo5RVlaaQ3QtlVniIuDD6pwWlO7IFUKSWRIoSg4emkkCeKTOi+xH1P9dZjueX9mtSwmLRR+P4x+zWKx8xnMlBtqZfSf2mQvb3oGNGPMX4x+zWxmCMPyBDhH2k0uqmf5ksGrJ6X0/8k9GP2cVBtFvXoMIuLI7ISDK9aUwzPgrimg35eMKipOuIvxj9nFIiM9gyIR7h20nQWNy+LMqEiLhSZ0X6Ikc7V/6UHVr5f2cVB1a+X9nFQdWvl/ZxUHVr5f2cU/gAA/vowAAAK1szihWes9mpExwehWxDjni4hzBtBeNdTMb/NVHsPP4a/gZzd65IehdsTGaL5BfKM8lT7/NnKbqmVo3I/yU17beotFhya/aBq+ARGkjCggdVD83VxyJEYOXs1o4i0I8fHgiu4IQnRazH2Ur97EchxsaPjNMsLkLI7kKBjH4nI9qlGB/C+mxwEKeoehg5P4ImbbLUS8r4MYyxwGVU0UNgE7Z7b5UNPE2ONAlnmUqSdGdoMeo9okbfs8n3MpQ3/8MV5qeeQVA/ZeX0TCLb2mJEYTZpS407mF0NXesKDM5+IT9GEtahZOCSFN11g+0/K1mm9BeLViHYwnYoNhS1pIT0DtSU7kQCfk3TX0bHcXCNoFc4ZQNCEONGXY+3Usr+UjD0BOeappl3AkD833HLsoClaCUfmxvGbCbdbdFgJK4kJbOgxmii5OAAAAAAA');
+            background-repeat: no-repeat;
+            background-position: center;
+            background-size: contain;
+            opacity: 0.03;
+            z-index: 0;
+            pointer-events: none;
+        }
+        nav, section, footer { position: relative; z-index: 1; }
+    </style>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <nav class="navbar" id="navbar">
+        <div class="container nav-container">
+            <div class="nav-logo">
+                <a href="index.html"><img src="LOGO1.jpg" alt="Optima Trade" class="logo-img"></a>
+            </div>
+            <div class="nav-right">
+                <div class="language-selector">
+                    <button class="lang-btn active" onclick="changeLanguage('fr')" data-lang="fr">FR</button>
+                    <button class="lang-btn" onclick="changeLanguage('en')" data-lang="en">EN</button>
+                    <button class="lang-btn" onclick="changeLanguage('es')" data-lang="es">ES</button>
+                </div>
+                <button class="nav-toggle" id="navToggle">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html" class="nav-link">Accueil</a></li>
+                <li><a href="about.html" class="nav-link">À Propos</a></li>
+                <li><a href="products.html" class="nav-link active">Produits</a></li>
+                <li><a href="services.html" class="nav-link">Services</a></li>
+                <li><a href="certifications.html" class="nav-link">Certifications</a></li>
+                <li><a href="contact.html" class="nav-link">Contact</a></li>
+                <li><a href="contact.html" class="btn-nav">Demander un Devis</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <section class="page-hero">
+        <div class="hero-background"><div class="hero-overlay"></div></div>
+        <div class="container">
+            <h1 class="page-title">Spiritueux en Vrac</h1>
+            <p class="page-subtitle">Bases premium pour vos créations de spiritueux d'exception</p>
+        </div>
+    </section>
+
+    <section class="category-overview-section">
+        <div class="container">
+            <h2 class="section-title">Catégories de Produits</h2>
+            <div class="categories-nav-grid">
+                <a href="category-alimentaire.html" class="cat-nav-card">
+                    <i class="fas fa-apple-alt"></i>
+                    <h3>Alimentaire</h3>
+                    <p>Alcools alimentaires, ingrédients et applications agroalimentaires</p>
+                </a>
+                <a href="category-spiritueux.html" class="cat-nav-card active">
+                    <i class="fas fa-wine-bottle"></i>
+                    <h3>Spiritueux en Vrac</h3>
+                    <p>Whisky, cognac, brandy, gin, rhum et autres spiritueux</p>
+                </a>
+                <a href="category-applications.html" class="cat-nav-card">
+                    <i class="fas fa-cogs"></i>
+                    <h3>Applications Industrielles</h3>
+                    <p>Solutions techniques pour industries alimentaires et chimiques</p>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <section class="category-products-section">
+        <div class="container">
+            <div class="category-intro">
+                <p>Notre sélection de spiritueux en vrac de haute qualité pour la production artisanale et industrielle.</p>
+            </div>
+
+            <div class="products-list">
+                <div class="product-card-full">
+                    <div class="product-image-container">
+                        <div class="image-placeholder">
+                            <i class="fas fa-whiskey-glass"></i>
+                        </div>
+                        <span class="product-badge-premium">Premium</span>
+                    </div>
+                    <div class="product-info-full">
+                        <h3 class="product-title">Whisky en Vrac</h3>
+                        <p class="product-desc">Whisky écossais et irlandais de qualité supérieure, vieilli en fûts de chêne. Parfait pour l'assemblage, l'embouteillage privé ou la création de vos propres marques de whisky premium.</p>
+                        <ul class="product-specs">
+                            <li><i class="fas fa-check-circle"></i> Vieilli 3-12 ans</li>
+                            <li><i class="fas fa-check-circle"></i> Single malt / Blend</li>
+                            <li><i class="fas fa-check-circle"></i> Fûts de chêne</li>
+                            <li><i class="fas fa-check-circle"></i> Goût authentique</li>
+                        </ul>
+                        <div class="product-action">
+                            <div class="product-pricing">
+                                <span class="pricing-label">Prix:</span>
+                                <span class="pricing-value">Sur demande</span>
+                            </div>
+                            <a href="contact.html" class="btn btn-primary">
+                                <i class="fas fa-file-invoice"></i> Demander un Devis
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card-full">
+                    <div class="product-image-container">
+                        <div class="image-placeholder">
+                            <i class="fas fa-wine-glass-alt"></i>
+                        </div>
+                        <span class="product-badge-premium">Premium</span>
+                    </div>
+                    <div class="product-info-full">
+                        <h3 class="product-title">Cognac & Brandy</h3>
+                        <p class="product-desc">Cognac français authentique et brandy de qualité. Distillé selon les méthodes traditionnelles et vieilli avec soin. Idéal pour les assemblages haut de gamme et créations signature.</p>
+                        <ul class="product-specs">
+                            <li><i class="fas fa-check-circle"></i> Origine française</li>
+                            <li><i class="fas fa-check-circle"></i> VS, VSOP, XO</li>
+                            <li><i class="fas fa-check-circle"></i> Arômes complexes</li>
+                            <li><i class="fas fa-check-circle"></i> Méthode traditionnelle</li>
+                        </ul>
+                        <div class="product-action">
+                            <div class="product-pricing">
+                                <span class="pricing-label">Prix:</span>
+                                <span class="pricing-value">Sur demande</span>
+                            </div>
+                            <a href="contact.html" class="btn btn-primary">
+                                <i class="fas fa-file-invoice"></i> Demander un Devis
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card-full">
+                    <div class="product-image-container">
+                        <div class="image-placeholder">
+                            <i class="fas fa-cocktail"></i>
+                        </div>
+                    </div>
+                    <div class="product-info-full">
+                        <h3 class="product-title">Gin London Dry</h3>
+                        <p class="product-desc">Gin London Dry classique et gin aromatisé aux botaniques. Base neutre de qualité infusée avec des botaniques soigneusement sélectionnés. Parfait pour créer vos recettes uniques.</p>
+                        <ul class="product-specs">
+                            <li><i class="fas fa-check-circle"></i> Botaniques premium</li>
+                            <li><i class="fas fa-check-circle"></i> London Dry style</li>
+                            <li><i class="fas fa-check-circle"></i> Genièvre dominant</li>
+                            <li><i class="fas fa-check-circle"></i> Polyvalent</li>
+                        </ul>
+                        <div class="product-action">
+                            <div class="product-pricing">
+                                <span class="pricing-label">Prix:</span>
+                                <span class="pricing-value">Sur demande</span>
+                            </div>
+                            <a href="contact.html" class="btn btn-primary">
+                                <i class="fas fa-file-invoice"></i> Demander un Devis
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card-full">
+                    <div class="product-image-container">
+                        <div class="image-placeholder">
+                            <i class="fas fa-glass-martini-alt"></i>
+                        </div>
+                        <span class="product-badge-popular">Populaire</span>
+                    </div>
+                    <div class="product-info-full">
+                        <h3 class="product-title">Rhum Agricole & Traditionnel</h3>
+                        <p class="product-desc">Rhum blanc et ambré, agricole ou traditionnel. Distillé à partir de mélasse ou de jus de canne frais. Caractère caribéen authentique pour cocktails premium et vieillissement.</p>
+                        <ul class="product-specs">
+                            <li><i class="fas fa-check-circle"></i> Origine Caraïbes</li>
+                            <li><i class="fas fa-check-circle"></i> Blanc / Ambré</li>
+                            <li><i class="fas fa-check-circle"></i> Agricole / Traditionnel</li>
+                            <li><i class="fas fa-check-circle"></i> Caractère prononcé</li>
+                        </ul>
+                        <div class="product-action">
+                            <div class="product-pricing">
+                                <span class="pricing-label">Prix:</span>
+                                <span class="pricing-value">Sur demande</span>
+                            </div>
+                            <a href="contact.html" class="btn btn-primary">
+                                <i class="fas fa-file-invoice"></i> Demander un Devis
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card-full">
+                    <div class="product-image-container">
+                        <div class="image-placeholder">
+                            <i class="fas fa-glass-whiskey"></i>
+                        </div>
+                    </div>
+                    <div class="product-info-full">
+                        <h3 class="product-title">Vodka Premium</h3>
+                        <p class="product-desc">Vodka ultra-pure multi-distillée à partir de céréales ou pommes de terre. Neutralité parfaite et douceur exceptionnelle. Idéale pour créations premium et vodkas aromatisées.</p>
+                        <ul class="product-specs">
+                            <li><i class="fas fa-check-circle"></i> Ultra-pure</li>
+                            <li><i class="fas fa-check-circle"></i> 5x distillée</li>
+                            <li><i class="fas fa-check-circle"></i> Très douce</li>
+                            <li><i class="fas fa-check-circle"></i> Base parfaite</li>
+                        </ul>
+                        <div class="product-action">
+                            <div class="product-pricing">
+                                <span class="pricing-label">Prix:</span>
+                                <span class="pricing-value">Sur demande</span>
+                            </div>
+                            <a href="contact.html" class="btn btn-primary">
+                                <i class="fas fa-file-invoice"></i> Demander un Devis
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card-full">
+                    <div class="product-image-container">
+                        <div class="image-placeholder">
+                            <i class="fas fa-lemon"></i>
+                        </div>
+                        <span class="product-badge-new">Nouveau</span>
+                    </div>
+                    <div class="product-info-full">
+                        <h3 class="product-title">Tequila & Mezcal</h3>
+                        <p class="product-desc">Tequila 100% agave et mezcal artisanal du Mexique. Distillé selon les traditions ancestrales. Notes fumées et végétales caractéristiques pour cocktails authentiques.</p>
+                        <ul class="product-specs">
+                            <li><i class="fas fa-check-circle"></i> 100% agave</li>
+                            <li><i class="fas fa-check-circle"></i> Origine mexicaine</li>
+                            <li><i class="fas fa-check-circle"></i> Méthode artisanale</li>
+                            <li><i class="fas fa-check-circle"></i> Notes fumées</li>
+                        </ul>
+                        <div class="product-action">
+                            <div class="product-pricing">
+                                <span class="pricing-label">Prix:</span>
+                                <span class="pricing-value">Sur demande</span>
+                            </div>
+                            <a href="contact.html" class="btn btn-primary">
+                                <i class="fas fa-file-invoice"></i> Demander un Devis
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="cta-section">
+        <div class="container">
+            <div class="cta-content">
+                <h2>Besoin d'une solution personnalisée ?</h2>
+                <p>Nos experts sont à votre disposition pour vous conseiller et créer une offre adaptée à vos besoins spécifiques</p>
+                <a href="contact.html" class="btn btn-primary btn-large">
+                    <i class="fas fa-phone-alt"></i> Contactez-nous
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-col">
+                    <img src="LOGO1.jpg" alt="Optima Trade" class="footer-logo">
+                    <p class="footer-description">Votre partenaire de confiance en approvisionnement industriel. Improve your business with Optima Trade.</p>
+                    <div class="social-links">
+                        <a href="#" class="social-link"><i class="fab fa-linkedin"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-facebook"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4 class="footer-title">Navigation</h4>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Accueil</a></li>
+                        <li><a href="about.html">À Propos</a></li>
+                        <li><a href="products.html">Produits</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="certifications.html">Certifications</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4 class="footer-title">Notre Présence</h4>
+                    <ul class="footer-links">
+                        <li>🇨🇲 Cameroun</li>
+                        <li>🇨🇮 Côte d'Ivoire</li>
+                        <li>🇲🇱 Mali</li>
+                        <li>🇸🇳 Sénégal</li>
+                        <li>🇨🇬 Congo</li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4 class="footer-title">Contact</h4>
+                    <ul class="footer-contact">
+                        <li><i class="fas fa-map-marker-alt"></i> Douala, Deido Grand Moulin face Quifeurou</li>
+                        <li><i class="fas fa-phone"></i> +237 656 353 555</li>
+                        <li><i class="fas fa-envelope"></i> contact@optimaexpertise.com</li>
+                        <li><i class="fas fa-clock"></i> Lun-Ven: 8h00-17h00</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Optima Trade. Tous droits réservés.</p>
+            </div>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>

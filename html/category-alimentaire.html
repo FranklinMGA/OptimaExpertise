@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Alcools alimentaires - Solutions pour l'agroalimentaire">
+    <title>Alimentaire - Optima Trade</title>
+    <link rel="stylesheet" href="styles-updated.css">
+    <style>
+        /* Watermark background */
+        body {
+            position: relative;
+        }
+        
+        body::before {
+            content: '';
+            position: fixed;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            width: 60%;
+            height: 60%;
+            background-image: url('data:image/webp;base64,UklGRsgFAABXRUJQVlA4WAoAAAAgAAAAYwEAswEASUNDUMgBAAAAAAHIAAAAAAQwAABtbnRyUkdCIFhZWiAH4AABAAEAAAAAAABhY3NwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQAA9tYAAQAAAADTLQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAlkZXNjAAAA8AAAACRyWFlaAAABFAAAABRnWFlaAAABKAAAABRiWFlaAAABPAAAABR3dHB0AAABUAAAABRyVFJDAAABZAAAAChnVFJDAAABZAAAAChiVFJDAAABZAAAAChjcHJ0AAABjAAAADxtbHVjAAAAAAAAAAEAAAAMZW5VUwAAAAgAAAAcAHMAUgBHAEJYWVogAAAAAAAAb6IAADj1AAADkFhZWiAAAAAAAABimQAAt4UAABjaWFlaIAAAAAAAACSgAAAPhAAAts9YWVogAAAAAAAA9tYAAQAAAADTLXBhcmEAAAAAAAQAAAACZmYAAPKnAAANWQAAE9AAAApbAAAAAAAAAABtbHVjAAAAAAAAAAEAAAAMZW5VUwAAACAAAAAcAEcAbwBvAGcAbABlACAASQBuAGMALgAgADIAMAAxADZWUDgg2gMAABBQAJ0BKmQBtAE+USSPRqOmIaEgkcnowAoJaW78Idj6yT5JuAdGSlVSntnjE7+3T4AGpcKTOi/REXCkzov0RFwpM6L9ERcKTOi/REXCkzov0RFwpM6L9ERcKTJGqQcZ7UHIWp0Y/ZxUHVr5e0NJ/1H0M/NlD/Xy/s4qDq18nRlEAbGfVQd9KDq18v7OIFWfL8GIfQ6tfL+zioOrWK870wQ4C36IM6L9ERcKTOhapWJ3rBOrskYccBFETIDabPyDl8v7OKWPRaGL4bsJdpZQoCmNk3mgRE8KR6FaQVJ30u81e+Z0lEtE6zBcftco0gbveNNe+FKDqvsmpkRW52wTfkTPIFT8RxvEzH5OalQLfnovrbjGT/3P5StpSPsUpiAQEfAX6H0+Ym+MdbDElTDW0LNYDn6UHTymisBSWuhY+sev5fVAdF8YhBCxRkEyynxj9iDxuLmGP1no3wkEafzFLoaNN0B4lERalUmOrXy/jPXvMqgmWOUwyU99KURS7/zvgfuTVbvKS181VnFQa9ARuG5PJkWEXBs3bA+PZUbBNVoy3dwia+X8nlVPEWiF5BmC0EFJG/Vsv3SR+hIieDlriXPyDq1lUtXo5RVlaaQ3QtlVniIuDD6pwWlO7IFUKSWRIoSg4emkkCeKTOi+xH1P9dZjueX9mtSwmLRR+P4x+zWKx8xnMlBtqZfSf2mQvb3oGNGPMX4x+zWxmCMPyBDhH2k0uqmf5ksGrJ6X0/8k9GP2cVBtFvXoMIuLI7ISDK9aUwzPgrimg35eMKipOuIvxj9nFIiM9gyIR7h20nQWNy+LMqEiLhSZ0X6Ikc7V/6UHVr5f2cVB1a+X9nFQdWvl/ZxUHVr5f2cU/gAA/vowAAAK1szihWes9mpExwehWxDjni4hzBtBeNdTMb/NVHsPP4a/gZzd65IehdsTGaL5BfKM8lT7/NnKbqmVo3I/yU17beotFhya/aBq+ARGkjCggdVD83VxyJEYOXs1o4i0I8fHgiu4IQnRazH2Ur97EchxsaPjNMsLkLI7kKBjH4nI9qlGB/C+mxwEKeoehg5P4ImbbLUS8r4MYyxwGVU0UNgE7Z7b5UNPE2ONAlnmUqSdGdoMeo9okbfs8n3MpQ3/8MV5qeeQVA/ZeX0TCLb2mJEYTZpS407mF0NXesKDM5+IT9GEtahZOCSFN11g+0/K1mm9BeLViHYwnYoNhS1pIT0DtSU7kQCfk3TX0bHcXCNoFc4ZQNCEONGXY+3Usr+UjD0BOeappl3AkD833HLsoClaCUfmxvGbCbdbdFgJK4kJbOgxmii5OAAAAAAA');
+            background-repeat: no-repeat;
+            background-position: center;
+            background-size: contain;
+            opacity: 0.03;
+            z-index: 0;
+            pointer-events: none;
+        }
+        
+        nav, section, footer {
+            position: relative;
+            z-index: 1;
+        }
+    </style>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <nav class="navbar" id="navbar">
+        <div class="container nav-container">
+            <div class="nav-logo">
+                <a href="index.html"> <img src="LOGO1.jpg" alt="Optima Trade" class="logo-img"></a>
+            </div>
+            <div class="nav-right">
+                <div class="language-selector">
+                    <button class="lang-btn active" onclick="changeLanguage('fr')" data-lang="fr">FR</button>
+                    <button class="lang-btn" onclick="changeLanguage('en')" data-lang="en">EN</button>
+                    <button class="lang-btn" onclick="changeLanguage('es')" data-lang="es">ES</button>
+                </div>
+                <button class="nav-toggle" id="navToggle">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html" class="nav-link" data-translate="nav-home">Accueil</a></li>
+                <li><a href="about.html" class="nav-link" data-translate="nav-about">À Propos</a></li>
+                <li><a href="products.html" class="nav-link active" data-translate="nav-products">Produits</a></li>
+                <li><a href="services.html" class="nav-link" data-translate="nav-services">Services</a></li>
+                <li><a href="certifications.html" class="nav-link" data-translate="nav-certifications">Certifications</a></li>
+                <li><a href="contact.html" class="nav-link" data-translate="nav-contact">Contact</a></li>
+                <li><a href="contact.html" class="btn-nav" data-translate="btn-quote">Demander un Devis</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <section class="page-hero">
+        <div class="hero-background"><div class="hero-overlay"></div></div>
+        <div class="container">
+            <h1 class="page-title">Alcools Alimentaires</h1>
+            <p class="page-subtitle">Solutions de qualité pour l'industrie agroalimentaire</p>
+        </div>
+    </section>
+
+    <section class="category-overview-section">
+        <div class="container">
+            <h2 class="section-title">Catégories de Produits</h2>
+            <div class="categories-nav-grid">
+                <a href="category-alimentaire.html" class="cat-nav-card active">
+                    <i class="fas fa-apple-alt"></i>
+                    <h3>Alimentaire</h3>
+                    <p>Alcools alimentaires, ingrédients et applications agroalimentaires</p>
+                </a>
+                <a href="category-spiritueux.html" class="cat-nav-card">
+                    <i class="fas fa-wine-bottle"></i>
+                    <h3>Spiritueux en Vrac</h3>
+                    <p>Whisky, cognac, brandy, gin, rhum et autres spiritueux</p>
+                </a>
+                <a href="category-applications.html" class="cat-nav-card">
+                    <i class="fas fa-cogs"></i>
+                    <h3>Applications Industrielles</h3>
+                    <p>Solutions techniques pour industries alimentaires et chimiques</p>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <section class="category-products-section">
+        <div class="container">
+            <div class="category-intro">
+                <p>Découvrez notre gamme complète d'alcools alimentaires et d'ingrédients de qualité supérieure pour l'industrie agroalimentaire.</p>
+            </div>
+
+            <div class="products-list">
+                <div class="product-card-full">
+                    <div class="product-image-container">
+                        <div class="image-placeholder">
+                            <i class="fas fa-flask"></i>
+                        </div>
+                        <span class="product-badge-popular">Populaire</span>
+                    </div>
+                    <div class="product-info-full">
+                        <h3 class="product-title">Éthanol Alimentaire 96%</h3>
+                        <p class="product-desc">Éthanol de qualité alimentaire certifié, idéal pour la production de spiritueux, extraits alimentaires, arômes et applications pharmaceutiques. Pureté garantie et conforme aux normes européennes.</p>
+                        <ul class="product-specs">
+                            <li><i class="fas fa-check-circle"></i> Pureté 96% min</li>
+                            <li><i class="fas fa-check-circle"></i> Certifié alimentaire</li>
+                            <li><i class="fas fa-check-circle"></i> Origine végétale</li>
+                            <li><i class="fas fa-check-circle"></i> Sans OGM</li>
+                        </ul>
+                        <div class="product-action">
+                            <div class="product-pricing">
+                                <span class="pricing-label">Prix:</span>
+                                <span class="pricing-value">Sur demande</span>
+                            </div>
+                            <a href="contact.html" class="btn btn-primary">
+                                <i class="fas fa-file-invoice"></i> Demander un Devis
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card-full">
+                    <div class="product-image-container">
+                        <div class="image-placeholder">
+                            <i class="fas fa-vial"></i>
+                        </div>
+                    </div>
+                    <div class="product-info-full">
+                        <h3 class="product-title">Alcool Neutre de Céréales</h3>
+                        <p class="product-desc">Alcool neutre premium distillé à partir de céréales sélectionnées. Parfait pour la production de vodka, gin et autres spiritueux neutres. Qualité organoleptique exceptionnelle.</p>
+                        <ul class="product-specs">
+                            <li><i class="fas fa-check-circle"></i> Base céréales</li>
+                            <li><i class="fas fa-check-circle"></i> Multi-distillé</li>
+                            <li><i class="fas fa-check-circle"></i> Goût neutre</li>
+                            <li><i class="fas fa-check-circle"></i> Qualité premium</li>
+                        </ul>
+                        <div class="product-action">
+                            <div class="product-pricing">
+                                <span class="pricing-label">Prix:</span>
+                                <span class="pricing-value">Sur demande</span>
+                            </div>
+                            <a href="contact.html" class="btn btn-primary">
+                                <i class="fas fa-file-invoice"></i> Demander un Devis
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card-full">
+                    <div class="product-image-container">
+                        <div class="image-placeholder">
+                            <i class="fas fa-leaf"></i>
+                        </div>
+                        <span class="product-badge-bio">Bio</span>
+                    </div>
+                    <div class="product-info-full">
+                        <h3 class="product-title">Éthanol Organique Certifié</h3>
+                        <p class="product-desc">Éthanol biologique certifié issu de l'agriculture biologique. Idéal pour les produits alimentaires bio, cosmétiques naturels et applications pharmaceutiques respectueuses de l'environnement.</p>
+                        <ul class="product-specs">
+                            <li><i class="fas fa-check-circle"></i> Certifié biologique</li>
+                            <li><i class="fas fa-check-circle"></i> Éco-responsable</li>
+                            <li><i class="fas fa-check-circle"></i> Traçabilité complète</li>
+                            <li><i class="fas fa-check-circle"></i> Durable</li>
+                        </ul>
+                        <div class="product-action">
+                            <div class="product-pricing">
+                                <span class="pricing-label">Prix:</span>
+                                <span class="pricing-value">Sur demande</span>
+                            </div>
+                            <a href="contact.html" class="btn btn-primary">
+                                <i class="fas fa-file-invoice"></i> Demander un Devis
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card-full">
+                    <div class="product-image-container">
+                        <div class="image-placeholder">
+                            <i class="fas fa-seedling"></i>
+                        </div>
+                    </div>
+                    <div class="product-info-full">
+                        <h3 class="product-title">Alcool de Canne à Sucre</h3>
+                        <p class="product-desc">Alcool agricole distillé à partir de canne à sucre. Base authentique pour rhums, punchs et cocktails tropicaux. Caractère aromatique unique et notes végétales subtiles.</p>
+                        <ul class="product-specs">
+                            <li><i class="fas fa-check-circle"></i> 100% canne à sucre</li>
+                            <li><i class="fas fa-check-circle"></i> Aromatique</li>
+                            <li><i class="fas fa-check-circle"></i> Origine tropicale</li>
+                            <li><i class="fas fa-check-circle"></i> Authentique</li>
+                        </ul>
+                        <div class="product-action">
+                            <div class="product-pricing">
+                                <span class="pricing-label">Prix:</span>
+                                <span class="pricing-value">Sur demande</span>
+                            </div>
+                            <a href="contact.html" class="btn btn-primary">
+                                <i class="fas fa-file-invoice"></i> Demander un Devis
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="cta-section">
+        <div class="container">
+            <div class="cta-content">
+                <h2>Besoin d'une solution personnalisée ?</h2>
+                <p>Nos experts sont à votre disposition pour vous conseiller et créer une offre adaptée à vos besoins spécifiques</p>
+                <a href="contact.html" class="btn btn-primary btn-large">
+                    <i class="fas fa-phone-alt"></i> Contactez-nous
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-col">
+                    <img src="LOGO1.jpg" alt="Optima Trade" class="footer-logo">
+                    <p class="footer-description">Votre partenaire de confiance en approvisionnement industriel. Improve your business with Optima Trade.</p>
+                    <div class="social-links">
+                        <a href="#" class="social-link" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                        <a href="#" class="social-link" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="social-link" aria-label="Facebook"><i class="fab fa-facebook"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4 class="footer-title">Navigation</h4>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Accueil</a></li>
+                        <li><a href="about.html">À Propos</a></li>
+                        <li><a href="products.html">Produits</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="certifications.html">Certifications</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4 class="footer-title">Notre Présence</h4>
+                    <ul class="footer-links">
+                        <li>🇨🇲 Cameroun</li>
+                        <li>🇨🇮 Côte d'Ivoire</li>
+                        <li>🇲🇱 Mali</li>
+                        <li>🇸🇳 Sénégal</li>
+                        <li>🇨🇬 Congo</li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4 class="footer-title">Contact</h4>
+                    <ul class="footer-contact">
+                        <li><i class="fas fa-map-marker-alt"></i> Douala, Deido Grand Moulin face Quifeurou</li>
+                        <li><i class="fas fa-phone"></i> +237 656 353 555</li>
+                        <li><i class="fas fa-envelope"></i> contact@optimaexpertise.com</li>
+                        <li><i class="fas fa-clock"></i> Lun-Ven: 8h00-17h00</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; <span id="currentYear">2025</span> Optima Trade. Tous droits réservés.</p>
+            </div>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>

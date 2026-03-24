@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Applications industrielles - Solutions techniques pour industries">
+    <title>Applications Industrielles - Optima Trade</title>
+    <link rel="stylesheet" href="styles-updated.css">
+    <style>
+        body::before {
+            content: '';
+            position: fixed;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            width: 60%;
+            height: 60%;
+            background-image: url('data:image/webp;base64,UklGRsgFAABXRUJQVlA4WAoAAAAgAAAAYwEAswEASUNDUMgBAAAAAAHIAAAAAAQwAABtbnRyUkdCIFhZWiAH4AABAAEAAAAAAABhY3NwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQAA9tYAAQAAAADTLQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAlkZXNjAAAA8AAAACRyWFlaAAABFAAAABRnWFlaAAABKAAAABRiWFlaAAABPAAAABR3dHB0AAABUAAAABRyVFJDAAABZAAAAChnVFJDAAABZAAAAChiVFJDAAABZAAAAChjcHJ0AAABjAAAADxtbHVjAAAAAAAAAAEAAAAMZW5VUwAAAAgAAAAcAHMAUgBHAEJYWVogAAAAAAAAb6IAADj1AAADkFhZWiAAAAAAAABimQAAt4UAABjaWFlaIAAAAAAAACSgAAAPhAAAts9YWVogAAAAAAAA9tYAAQAAAADTLXBhcmEAAAAAAAQAAAACZmYAAPKnAAANWQAAE9AAAApbAAAAAAAAAABtbHVjAAAAAAAAAAEAAAAMZW5VUwAAACAAAAAcAEcAbwBvAGcAbABlACAASQBuAGMALgAgADIAMAAxADZWUDgg2gMAABBQAJ0BKmQBtAE+USSPRqOmIaEgkcnowAoJaW78Idj6yT5JuAdGSlVSntnjE7+3T4AGpcKTOi/REXCkzov0RFwpM6L9ERcKTOi/REXCkzov0RFwpM6L9ERcKTJGqQcZ7UHIWp0Y/ZxUHVr5e0NJ/1H0M/NlD/Xy/s4qDq18nRlEAbGfVQd9KDq18v7OIFWfL8GIfQ6tfL+zioOrWK870wQ4C36IM6L9ERcKTOhapWJ3rBOrskYccBFETIDabPyDl8v7OKWPRaGL4bsJdpZQoCmNk3mgRE8KR6FaQVJ30u81e+Z0lEtE6zBcftco0gbveNNe+FKDqvsmpkRW52wTfkTPIFT8RxvEzH5OalQLfnovrbjGT/3P5StpSPsUpiAQEfAX6H0+Ym+MdbDElTDW0LNYDn6UHTymisBSWuhY+sev5fVAdF8YhBCxRkEyynxj9iDxuLmGP1no3wkEafzFLoaNN0B4lERalUmOrXy/jPXvMqgmWOUwyU99KURS7/zvgfuTVbvKS181VnFQa9ARuG5PJkWEXBs3bA+PZUbBNVoy3dwia+X8nlVPEWiF5BmC0EFJG/Vsv3SR+hIieDlriXPyDq1lUtXo5RVlaaQ3QtlVniIuDD6pwWlO7IFUKSWRIoSg4emkkCeKTOi+xH1P9dZjueX9mtSwmLRR+P4x+zWKx8xnMlBtqZfSf2mQvb3oGNGPMX4x+zWxmCMPyBDhH2k0uqmf5ksGrJ6X0/8k9GP2cVBtFvXoMIuLI7ISDK9aUwzPgrimg35eMKipOuIvxj9nFIiM9gyIR7h20nQWNy+LMqEiLhSZ0X6Ikc7V/6UHVr5f2cVB1a+X9nFQdWvl/ZxUHVr5f2cU/gAA/vowAAAK1szihWes9mpExwehWxDjni4hzBtBeNdTMb/NVHsPP4a/gZzd65IehdsTGaL5BfKM8lT7/NnKbqmVo3I/yU17beotFhya/aBq+ARGkjCggdVD83VxyJEYOXs1o4i0I8fHgiu4IQnRazH2Ur97EchxsaPjNMsLkLI7kKBjH4nI9qlGB/C+mxwEKeoehg5P4ImbbLUS8r4MYyxwGVU0UNgE7Z7b5UNPE2ONAlnmUqSdGdoMeo9okbfs8n3MpQ3/8MV5qeeQVA/ZeX0TCLb2mJEYTZpS407mF0NXesKDM5+IT9GEtahZOCSFN11g+0/K1mm9BeLViHYwnYoNhS1pIT0DtSU7kQCfk3TX0bHcXCNoFc4ZQNCEONGXY+3Usr+UjD0BOeappl3AkD833HLsoClaCUfmxvGbCbdbdFgJK4kJbOgxmii5OAAAAAAA');
+            background-repeat: no-repeat;
+            background-position: center;
+            background-size: contain;
+            opacity: 0.03;
+            z-index: 0;
+            pointer-events: none;
+        }
+        nav, section, footer { position: relative; z-index: 1; }
+    </style>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <nav class="navbar" id="navbar">
+        <div class="container nav-container">
+            <div class="nav-logo">
+                <a href="index.html"> <img src="LOGO1.jpg" alt="Optima Trade" class="logo-img"></a>
+            </div>
+            <div class="nav-right">
+                <div class="language-selector">
+                    <button class="lang-btn active" onclick="changeLanguage('fr')" data-lang="fr">FR</button>
+                    <button class="lang-btn" onclick="changeLanguage('en')" data-lang="en">EN</button>
+                    <button class="lang-btn" onclick="changeLanguage('es')" data-lang="es">ES</button>
+                </div>
+                <button class="nav-toggle" id="navToggle">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html" class="nav-link">Accueil</a></li>
+                <li><a href="about.html" class="nav-link">À Propos</a></li>
+                <li><a href="products.html" class="nav-link active">Produits</a></li>
+                <li><a href="services.html" class="nav-link">Services</a></li>
+                <li><a href="certifications.html" class="nav-link">Certifications</a></li>
+                <li><a href="contact.html" class="nav-link">Contact</a></li>
+                <li><a href="contact.html" class="btn-nav">Demander un Devis</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <section class="page-hero">
+        <div class="hero-background"><div class="hero-overlay"></div></div>
+        <div class="container">
+            <h1 class="page-title">Applications Industrielles</h1>
+            <p class="page-subtitle">Solutions techniques adaptées à vos processus industriels</p>
+        </div>
+    </section>
+
+    <section class="category-overview-section">
+        <div class="container">
+            <h2 class="section-title">Catégories de Produits</h2>
+            <div class="categories-nav-grid">
+                <a href="category-alimentaire.html" class="cat-nav-card">
+                    <i class="fas fa-apple-alt"></i>
+                    <h3>Alimentaire</h3>
+                    <p>Alcools alimentaires, ingrédients et applications agroalimentaires</p>
+                </a>
+                <a href="category-spiritueux.html" class="cat-nav-card">
+                    <i class="fas fa-wine-bottle"></i>
+                    <h3>Spiritueux en Vrac</h3>
+                    <p>Whisky, cognac, brandy, gin, rhum et autres spiritueux</p>
+                </a>
+                <a href="category-applications.html" class="cat-nav-card active">
+                    <i class="fas fa-cogs"></i>
+                    <h3>Applications Industrielles</h3>
+                    <p>Solutions techniques pour industries alimentaires et chimiques</p>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <section class="category-products-section">
+        <div class="container">
+            <div class="category-intro">
+                <p>Des solutions d'éthanol technique pour tous vos besoins industriels : chimie, cosmétique, pharmaceutique et plus encore.</p>
+            </div>
+
+            <div class="products-list">
+                <div class="product-card-full">
+                    <div class="product-image-container">
+                        <div class="image-placeholder">
+                            <i class="fas fa-pills"></i>
+                        </div>
+                        <span class="product-badge-certified">Certifié</span>
+                    </div>
+                    <div class="product-info-full">
+                        <h3 class="product-title">Éthanol Pharmaceutique USP/EP</h3>
+                        <p class="product-desc">Éthanol de qualité pharmaceutique conforme aux normes USP et Pharmacopée Européenne. Utilisé dans la fabrication de médicaments, teintures, sirops et préparations magistrales.</p>
+                        <ul class="product-specs">
+                            <li><i class="fas fa-check-circle"></i> Norme USP/EP</li>
+                            <li><i class="fas fa-check-circle"></i> Usage pharmaceutique</li>
+                            <li><i class="fas fa-check-circle"></i> Certificat d'analyse</li>
+                            <li><i class="fas fa-check-circle"></i> Très haute pureté</li>
+                        </ul>
+                        <div class="product-action">
+                            <div class="product-pricing">
+                                <span class="pricing-label">Prix:</span>
+                                <span class="pricing-value">Sur demande</span>
+                            </div>
+                            <a href="contact.html" class="btn btn-primary">
+                                <i class="fas fa-file-invoice"></i> Demander un Devis
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card-full">
+                    <div class="product-image-container">
+                        <div class="image-placeholder">
+                            <i class="fas fa-spa"></i>
+                        </div>
+                        <span class="product-badge-popular">Populaire</span>
+                    </div>
+                    <div class="product-info-full">
+                        <h3 class="product-title">Éthanol Cosmétique</h3>
+                        <p class="product-desc">Éthanol spécialement conçu pour l'industrie cosmétique. Parfait pour parfums, lotions, gels hydro-alcooliques, toniques et autres produits de beauté. Doux pour la peau.</p>
+                        <ul class="product-specs">
+                            <li><i class="fas fa-check-circle"></i> Grade cosmétique</li>
+                            <li><i class="fas fa-check-circle"></i> Doux pour la peau</li>
+                            <li><i class="fas fa-check-circle"></i> Sans odeur</li>
+                            <li><i class="fas fa-check-circle"></i> Conforme REACH</li>
+                        </ul>
+                        <div class="product-action">
+                            <div class="product-pricing">
+                                <span class="pricing-label">Prix:</span>
+                                <span class="pricing-value">Sur demande</span>
+                            </div>
+                            <a href="contact.html" class="btn btn-primary">
+                                <i class="fas fa-file-invoice"></i> Demander un Devis
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card-full">
+                    <div class="product-image-container">
+                        <div class="image-placeholder">
+                            <i class="fas fa-industry"></i>
+                        </div>
+                    </div>
+                    <div class="product-info-full">
+                        <h3 class="product-title">Éthanol Industriel Technique</h3>
+                        <p class="product-desc">Éthanol technique pour applications industrielles variées : solvant, nettoyage, synthèse chimique, encres et vernis. Rapport qualité-prix optimal pour grandes quantités.</p>
+                        <ul class="product-specs">
+                            <li><i class="fas fa-check-circle"></i> Excellent solvant</li>
+                            <li><i class="fas fa-check-circle"></i> Usage industriel</li>
+                            <li><i class="fas fa-check-circle"></i> Disponible en vrac</li>
+                            <li><i class="fas fa-check-circle"></i> Économique</li>
+                        </ul>
+                        <div class="product-action">
+                            <div class="product-pricing">
+                                <span class="pricing-label">Prix:</span>
+                                <span class="pricing-value">Sur demande</span>
+                            </div>
+                            <a href="contact.html" class="btn btn-primary">
+                                <i class="fas fa-file-invoice"></i> Demander un Devis
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card-full">
+                    <div class="product-image-container">
+                        <div class="image-placeholder">
+                            <i class="fas fa-hand-sparkles"></i>
+                        </div>
+                        <span class="product-badge-hygienic">Hygiène</span>
+                    </div>
+                    <div class="product-info-full">
+                        <h3 class="product-title">Éthanol pour Désinfection</h3>
+                        <p class="product-desc">Éthanol 70% optimal pour désinfection médicale et sanitaire. Conforme aux normes d'hygiène hospitalière. Utilisé pour gels hydro-alcooliques et solutions antiseptiques.</p>
+                        <ul class="product-specs">
+                            <li><i class="fas fa-check-circle"></i> Concentration 70%</li>
+                            <li><i class="fas fa-check-circle"></i> Antibactérien</li>
+                            <li><i class="fas fa-check-circle"></i> Norme hospitalière</li>
+                            <li><i class="fas fa-check-circle"></i> Sécuritaire</li>
+                        </ul>
+                        <div class="product-action">
+                            <div class="product-pricing">
+                                <span class="pricing-label">Prix:</span>
+                                <span class="pricing-value">Sur demande</span>
+                            </div>
+                            <a href="contact.html" class="btn btn-primary">
+                                <i class="fas fa-file-invoice"></i> Demander un Devis
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card-full">
+                    <div class="product-image-container">
+                        <div class="image-placeholder">
+                            <i class="fas fa-microscope"></i>
+                        </div>
+                        <span class="product-badge-analytical">Analytique</span>
+                    </div>
+                    <div class="product-info-full">
+                        <h3 class="product-title">Éthanol pour Laboratoire</h3>
+                        <p class="product-desc">Éthanol de qualité analytique (ACS, HPLC) pour analyses et recherche en laboratoire. Pureté maximale pour chromatographie, spectroscopie et synthèse organique.</p>
+                        <ul class="product-specs">
+                            <li><i class="fas fa-check-circle"></i> Grade ACS/HPLC</li>
+                            <li><i class="fas fa-check-circle"></i> Pour analyses</li>
+                            <li><i class="fas fa-check-circle"></i> Pureté maximale</li>
+                            <li><i class="fas fa-check-circle"></i> Recherche</li>
+                        </ul>
+                        <div class="product-action">
+                            <div class="product-pricing">
+                                <span class="pricing-label">Prix:</span>
+                                <span class="pricing-value">Sur demande</span>
+                            </div>
+                            <a href="contact.html" class="btn btn-primary">
+                                <i class="fas fa-file-invoice"></i> Demander un Devis
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card-full">
+                    <div class="product-image-container">
+                        <div class="image-placeholder">
+                            <i class="fas fa-spray-can"></i>
+                        </div>
+                        <span class="product-badge-premium">Premium</span>
+                    </div>
+                    <div class="product-info-full">
+                        <h3 class="product-title">Éthanol pour Parfumerie</h3>
+                        <p class="product-desc">Éthanol extra-pur spécialement dénaturé pour l'industrie de la parfumerie et des fragrances. Ne masque pas les notes olfactives. Idéal pour parfums fins et eaux de toilette.</p>
+                        <ul class="product-specs">
+                            <li><i class="fas fa-check-circle"></i> Spécial parfumerie</li>
+                            <li><i class="fas fa-check-circle"></i> Neutre olfactif</li>
+                            <li><i class="fas fa-check-circle"></i> Qualité luxe</li>
+                            <li><i class="fas fa-check-circle"></i> Dénaturé</li>
+                        </ul>
+                        <div class="product-action">
+                            <div class="product-pricing">
+                                <span class="pricing-label">Prix:</span>
+                                <span class="pricing-value">Sur demande</span>
+                            </div>
+                            <a href="contact.html" class="btn btn-primary">
+                                <i class="fas fa-file-invoice"></i> Demander un Devis
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="cta-section">
+        <div class="container">
+            <div class="cta-content">
+                <h2>Besoin d'une solution personnalisée ?</h2>
+                <p>Nos experts sont à votre disposition pour vous conseiller et créer une offre adaptée à vos besoins spécifiques</p>
+                <a href="contact.html" class="btn btn-primary btn-large">
+                    <i class="fas fa-phone-alt"></i> Contactez-nous
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-col">
+                    <img src="LOGO1.jpg" alt="Optima Trade" class="footer-logo">
+                    <p class="footer-description">Votre partenaire de confiance en approvisionnement industriel. Improve your business with Optima Trade.</p>
+                    <div class="social-links">
+                        <a href="#" class="social-link"><i class="fab fa-linkedin"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-facebook"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4 class="footer-title">Navigation</h4>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Accueil</a></li>
+                        <li><a href="about.html">À Propos</a></li>
+                        <li><a href="products.html">Produits</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="certifications.html">Certifications</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4 class="footer-title">Notre Présence</h4>
+                    <ul class="footer-links">
+                        <li>🇨🇲 Cameroun</li>
+                        <li>🇨🇮 Côte d'Ivoire</li>
+                        <li>🇲🇱 Mali</li>
+                        <li>🇸🇳 Sénégal</li>
+                        <li>🇨🇬 Congo</li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4 class="footer-title">Contact</h4>
+                    <ul class="footer-contact">
+                        <li><i class="fas fa-map-marker-alt"></i> Douala, Deido Grand Moulin face Quifeurou</li>
+                        <li><i class="fas fa-phone"></i> +237 656 353 555</li>
+                        <li><i class="fas fa-envelope"></i> contact@optimaexpertise.com</li>
+                        <li><i class="fas fa-clock"></i> Lun-Ven: 8h00-17h00</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Optima Trade. Tous droits réservés.</p>
+            </div>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
